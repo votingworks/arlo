@@ -8,7 +8,7 @@ exports[`Audit Setup > Contests > renders empty opportunistic state correctly 1`
   >
     <section
       aria-label="Opportunistic Contests"
-      class="sc-bRBYWo gEFjPK"
+      class="sc-hzDkRC jOtlEn"
     >
       <h2
         class="bp3-heading sc-gPEVay buZaEY"
@@ -415,7 +415,7 @@ exports[`Audit Setup > Contests > renders empty targeted state correctly 1`] = `
   >
     <section
       aria-label="Target Contests"
-      class="sc-bRBYWo gEFjPK"
+      class="sc-hzDkRC jOtlEn"
     >
       <h2
         class="bp3-heading sc-gPEVay buZaEY"
@@ -822,7 +822,7 @@ exports[`Audit Setup > Contests > renders filled opportunistic state correctly 1
   >
     <section
       aria-label="Opportunistic Contests"
-      class="sc-bRBYWo gEFjPK"
+      class="sc-hzDkRC jOtlEn"
     >
       <h2
         class="bp3-heading sc-gPEVay buZaEY"
@@ -1229,7 +1229,7 @@ exports[`Audit Setup > Contests > renders filled targeted state correctly 1`] = 
   >
     <section
       aria-label="Target Contests"
-      class="sc-bRBYWo gEFjPK"
+      class="sc-hzDkRC jOtlEn"
     >
       <h2
         class="bp3-heading sc-gPEVay buZaEY"
