@@ -1,5 +1,5 @@
 import React from 'react'
-import { Dialog, Spinner, Intent, Classes, H4 } from '@blueprintjs/core'
+import { Dialog, Spinner, Intent, Classes } from '@blueprintjs/core'
 import styled from 'styled-components'
 import { useSamplePreview } from '../../useRoundsAuditAdmin'
 import { FlexTable } from '../../../Atoms/Table'
@@ -42,9 +42,16 @@ const SamplePreview: React.FC<IProps> = ({
             return (
               <CenteredMessage>
                 <Spinner intent={Intent.PRIMARY} />
-                <H4 style={{ marginTop: '20px' }}>
+                <p
+                  style={{
+                    marginTop: '20px',
+                    fontSize: '18px',
+                    fontWeight: 600,
+                    lineHeight: '21px',
+                  }}
+                >
                   Drawing a random sample of ballots...
-                </H4>
+                </p>
                 <p>For large elections, this can take a couple of minutes.</p>
               </CenteredMessage>
             )

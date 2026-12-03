@@ -1,6 +1,6 @@
 import React, { useRef } from 'react'
 import { useParams, Redirect, useHistory } from 'react-router-dom'
-import { Spinner, H3, Intent, AnchorButton } from '@blueprintjs/core'
+import { Spinner, Intent, AnchorButton } from '@blueprintjs/core'
 import { useQueryClient } from 'react-query'
 import {
   useRounds,
@@ -18,6 +18,7 @@ import { jurisdictionsQueryKey, useJurisdictions } from '../useJurisdictions'
 import { useContests } from '../useContests'
 import { useAuditSettings } from '../useAuditSettings'
 import { Wrapper, Inner } from '../Atoms/Wrapper'
+import Heading from '../Atoms/Heading'
 import { AuditAdminStatusBox } from '../Atoms/StatusBox'
 import { RefreshTag } from '../Atoms/RefreshTag'
 import AsyncButton from '../Atoms/AsyncButton'
@@ -93,7 +94,9 @@ const AuditAdminView: React.FC = () => {
             <div style={{ marginBottom: '20px' }}>
               <Spinner size={Spinner.SIZE_LARGE} intent={Intent.PRIMARY} />
             </div>
-            <H3>Drawing a random sample of ballots...</H3>
+            <Heading level={1} size={3}>
+              Drawing a random sample of ballots...
+            </Heading>
             <p>For large elections, this can take a couple of minutes.</p>
           </div>
         </Inner>
