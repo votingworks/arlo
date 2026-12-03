@@ -79,6 +79,12 @@ const InstructionsList = styled(OL)`
   }
 `
 
+const ConfirmedSelection = styled.div`
+  margin: 1em 0;
+  font-size: 1.17em;
+  font-weight: bold;
+`
+
 const ConfirmationModalTitle = styled.span`
   display: inline-block;
   margin-top: 10px;
@@ -130,20 +136,22 @@ const InterpretationSummary: React.FC<IInterpretationSummaryProps> = ({
     return (
       <>
         {choiceNames.map(choiceName => (
-          <h3 key={choiceName}>{choiceName}</h3>
+          <ConfirmedSelection key={choiceName}>{choiceName}</ConfirmedSelection>
         ))}
-        {isInvalidWriteInChecked && <h3>Invalid Write-In</h3>}
+        {isInvalidWriteInChecked && (
+          <ConfirmedSelection>Invalid Write-In</ConfirmedSelection>
+        )}
       </>
     )
   }
   if (isBlankVoteChecked) {
-    return <h3>Blank Vote</h3>
+    return <ConfirmedSelection>Blank Vote</ConfirmedSelection>
   }
   if (isContestNotOnBallotChecked) {
-    return <h3>Not on Ballot</h3>
+    return <ConfirmedSelection>Not on Ballot</ConfirmedSelection>
   }
   if (isInvalidWriteInChecked) {
-    return <h3>Invalid Write-In</h3>
+    return <ConfirmedSelection>Invalid Write-In</ConfirmedSelection>
   }
   return null
 }
@@ -228,7 +236,7 @@ const Ballot: React.FC<IProps> = ({
       title: confirmationModalTitle,
       description: (
         <div>
-          <h3>Ballot Not Found</h3>
+          <ConfirmedSelection>Ballot Not Found</ConfirmedSelection>
         </div>
       ),
       onYesClick: async () => {

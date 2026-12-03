@@ -9,7 +9,6 @@ import {
   Classes,
   Colors,
   Callout,
-  H3,
 } from '@blueprintjs/core'
 import { useMutation, useQueryClient, useQuery } from 'react-query'
 import { useForm, Controller } from 'react-hook-form'
@@ -286,7 +285,15 @@ const ConfirmTallyEntryLoginModal: React.FC<IConfirmTallyEntryLoginProps> = ({
                 color={Colors.GREEN3}
                 style={{ marginRight: '7px' }}
               />
-              <H3 style={{ margin: 0 }}>Login Confirmed</H3>
+              <div
+                style={{
+                  fontSize: '22px',
+                  fontWeight: 600,
+                  lineHeight: '25px',
+                }}
+              >
+                Login Confirmed
+              </div>
             </Row>
           )}
         </Column>

@@ -90,7 +90,7 @@ const JurisdictionDetail: React.FC<IJurisdictionDetailProps> = ({
           <StatusCard>
             <FileUpload
               title="Ballot Manifest"
-              headingLevel={5}
+              headingLevel={6}
               {...ballotManifestUpload}
               acceptFileTypes={['csv']}
               uploadDisabled={round !== null}
@@ -101,7 +101,7 @@ const JurisdictionDetail: React.FC<IJurisdictionDetailProps> = ({
             <StatusCard>
               <FileUpload
                 title="Candidate Totals by Batch"
-                headingLevel={5}
+                headingLevel={6}
                 {...batchTalliesUpload}
                 acceptFileTypes={['csv']}
                 uploadDisabled={!isManifestUploaded || round !== null}
@@ -176,7 +176,7 @@ const CvrsFileUpload = ({
     <>
       <FileUpload
         title="Cast Vote Records (CVR)"
-        headingLevel={5}
+        headingLevel={6}
         {...cvrsUpload}
         uploadFiles={uploadFiles}
         acceptFileTypes={

@@ -16,7 +16,6 @@ import {
   Callout,
   Colors,
   FormGroup,
-  H4,
 } from '@blueprintjs/core'
 import styled from 'styled-components'
 import useContestsJurisdictionAdmin from './useContestsJurisdictionAdmin'
@@ -26,6 +25,7 @@ import useFullHandTallyResults, {
 import { IRound } from '../AuditAdmin/useRoundsAuditAdmin'
 import { sum } from '../../utils/number'
 import CopyToClipboard from '../Atoms/CopyToClipboard'
+import Heading from '../Atoms/Heading'
 import { testNumber } from '../utilities'
 
 const FullHandTallyResultsForm = styled.form`
@@ -329,7 +329,7 @@ const FullHandTallyDataEntry: React.FC<IProps> = ({ round }) => {
                       style={{ display: 'flex' }}
                     >
                       <div style={{ flexGrow: 1 }}>
-                        <H4>Batch Info</H4>
+                        <Heading level={5}>Batch Info</Heading>
                         <FormGroup
                           label="Batch Name"
                           labelFor="editingBatch-batchName"
@@ -367,7 +367,7 @@ const FullHandTallyDataEntry: React.FC<IProps> = ({ round }) => {
                         </FormGroup>
                       </div>
                       <div style={{ marginLeft: '20px', flexGrow: 1 }}>
-                        <H4>Audited Votes</H4>
+                        <Heading level={5}>Audited Votes</Heading>
                         {contest.choices.map(choice => (
                           <div key={`editing-${choice.id}`}>
                             <FormGroup
