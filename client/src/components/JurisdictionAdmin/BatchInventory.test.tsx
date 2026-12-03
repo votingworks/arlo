@@ -157,10 +157,11 @@ const render = () =>
   )
 
 const expectToBeOnStep = async (name: string) => {
-  await screen.findByRole('heading', {
-    name,
-    current: 'step',
-  })
+  await waitFor(() =>
+    expect(screen.getByRole('listitem', { current: 'step' })).toHaveTextContent(
+      name
+    )
+  )
 }
 
 // We test each step in a separate test case in order to ensure that if the user

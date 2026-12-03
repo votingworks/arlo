@@ -56,6 +56,14 @@ const renderComponent = (stepPath = '') => {
   )
 }
 
+const expectToBeOnStep = async (name: string) => {
+  await waitFor(() =>
+    expect(screen.getByRole('listitem', { current: 'step' })).toHaveTextContent(
+      name
+    )
+  )
+}
+
 describe('BatchRoundSteps', () => {
   beforeEach(() => {
     vi.clearAllMocks()
@@ -78,59 +86,35 @@ describe('BatchRoundSteps', () => {
       renderComponent()
 
       // Defaults to Prepare Batches
-      await screen.findByRole('heading', {
-        name: 'Prepare Batches',
-        current: 'step',
-      })
+      await expectToBeOnStep('Prepare Batches')
 
       // Continue buttons
       userEvent.click(screen.getByRole('button', { name: /Continue/ }))
-      await screen.findByRole('heading', {
-        name: 'Set Up Tally Entry Accounts',
-        current: 'step',
-      })
+      await expectToBeOnStep('Set Up Tally Entry Accounts')
       userEvent.click(screen.getByRole('button', { name: /Continue/ }))
-      await screen.findByRole('heading', {
-        name: 'Enter Tallies',
-        current: 'step',
-      })
+      await expectToBeOnStep('Enter Tallies')
       expect(
         screen.queryByRole('button', { name: /Continue/ })
       ).not.toBeInTheDocument()
 
       // Back buttons
       userEvent.click(screen.getByRole('button', { name: /Back/ }))
-      await screen.findByRole('heading', {
-        name: 'Set Up Tally Entry Accounts',
-        current: 'step',
-      })
+      await expectToBeOnStep('Set Up Tally Entry Accounts')
       userEvent.click(screen.getByRole('button', { name: /Back/ }))
-      await screen.findByRole('heading', {
-        name: 'Prepare Batches',
-        current: 'step',
-      })
+      await expectToBeOnStep('Prepare Batches')
       expect(
         screen.queryByRole('button', { name: /Back/ })
       ).not.toBeInTheDocument()
 
       // Step title links
       userEvent.click(screen.getByRole('link', { name: 'Enter Tallies' }))
-      await screen.findByRole('heading', {
-        name: 'Enter Tallies',
-        current: 'step',
-      })
+      await expectToBeOnStep('Enter Tallies')
       userEvent.click(
         screen.getByRole('link', { name: 'Set Up Tally Entry Accounts' })
       )
-      await screen.findByRole('heading', {
-        name: 'Set Up Tally Entry Accounts',
-        current: 'step',
-      })
+      await expectToBeOnStep('Set Up Tally Entry Accounts')
       userEvent.click(screen.getByRole('link', { name: 'Prepare Batches' }))
-      await screen.findByRole('heading', {
-        name: 'Prepare Batches',
-        current: 'step',
-      })
+      await expectToBeOnStep('Prepare Batches')
     })
   })
 
@@ -141,10 +125,7 @@ describe('BatchRoundSteps', () => {
     ]
     await withMockFetch(expectedCalls, async () => {
       renderComponent()
-      await screen.findByRole('heading', {
-        name: 'Enter Tallies',
-        current: 'step',
-      })
+      await expectToBeOnStep('Enter Tallies')
     })
   })
 
@@ -158,10 +139,7 @@ describe('BatchRoundSteps', () => {
     ]
     await withMockFetch(expectedCalls, async () => {
       renderComponent('/prepare-batches')
-      await screen.findByRole('heading', {
-        name: 'Prepare Batches',
-        current: 'step',
-      })
+      await expectToBeOnStep('Prepare Batches')
 
       // Download batch retrieval list
       screen.getByRole('heading', { name: 'Retrieve Batches from Storage' })
@@ -274,10 +252,7 @@ describe('BatchRoundSteps', () => {
       ]
       await withMockFetch(expectedCalls, async () => {
         renderComponent('/tally-entry-accounts')
-        await screen.findByRole('heading', {
-          name: 'Set Up Tally Entry Accounts',
-          current: 'step',
-        })
+        await expectToBeOnStep('Set Up Tally Entry Accounts')
 
         // When tally entry accounts turned off, prompt to turn them on
         screen.getByText('Do you want to set up tally entry accounts?')
@@ -368,10 +343,7 @@ describe('BatchRoundSteps', () => {
 
     await withMockFetch(expectedCalls, async () => {
       renderComponent('/tally-entry-accounts')
-      await screen.findByRole('heading', {
-        name: 'Set Up Tally Entry Accounts',
-        current: 'step',
-      })
+      await expectToBeOnStep('Set Up Tally Entry Accounts')
 
       // On first poll, no requests
       await screen.findByText('No tally entry accounts have logged in yet')
@@ -477,10 +449,7 @@ describe('BatchRoundSteps', () => {
     ]
     await withMockFetch(expectedCalls, async () => {
       renderComponent('/enter-tallies')
-      await screen.findByRole('heading', {
-        name: 'Enter Tallies',
-        current: 'step',
-      })
+      await expectToBeOnStep('Enter Tallies')
 
       expect(screen.getAllByText('Batch One')).toHaveLength(2)
       // Comprehensive tests are in BatchRoundTallyEntry.test.tsx
@@ -499,10 +468,7 @@ describe('BatchRoundSteps', () => {
     ]
     await withMockFetch(expectedCalls, async () => {
       renderComponent('/enter-tallies')
-      await screen.findByRole('heading', {
-        name: 'Enter Tallies',
-        current: 'step',
-      })
+      await expectToBeOnStep('Enter Tallies')
       await screen.findByRole('table')
 
       screen.getByText('All batches audited')
@@ -534,10 +500,7 @@ describe('BatchRoundSteps', () => {
     ]
     await withMockFetch(expectedCalls, async () => {
       renderComponent('/enter-tallies')
-      await screen.findByRole('heading', {
-        name: 'Enter Tallies',
-        current: 'step',
-      })
+      await expectToBeOnStep('Enter Tallies')
 
       const finalizeButton = screen.getByRole('button', {
         name: /Finalize Tallies/,

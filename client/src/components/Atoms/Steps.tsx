@@ -1,6 +1,6 @@
 import React from 'react'
 import styled from 'styled-components'
-import { Card, Colors, H5, Icon } from '@blueprintjs/core'
+import { Card, Colors, Icon } from '@blueprintjs/core'
 
 /**
  * A set of components to display a multi-step process. Consists of a card
@@ -65,12 +65,12 @@ const StepListItemCircle = styled.div<{
   font-weight: 500;
 `
 
-const StepListItemLabel = styled(({ state: _, ...props }) => (
-  <H5 {...props} />
-))<{ state: StepState }>`
+const StepListItemLabel = styled.div<{ state: StepState }>`
   color: ${props =>
     props.state === 'current' ? Colors.DARK_GRAY1 : Colors.GRAY3};
-  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 19px;
 `
 
 interface IStepListItemProps {
@@ -84,16 +84,13 @@ export const StepListItem: React.FC<IStepListItemProps> = ({
   children,
 }) => {
   return (
-    <StepListItemContainer>
+    <StepListItemContainer
+      aria-current={state === 'current' ? 'step' : undefined}
+    >
       <StepListItemCircle state={state}>
         {state === 'complete' ? <Icon icon="tick" /> : stepNumber}
       </StepListItemCircle>
-      <StepListItemLabel
-        aria-current={state === 'current' ? 'step' : undefined}
-        state={state}
-      >
-        {children}
-      </StepListItemLabel>
+      <StepListItemLabel state={state}>{children}</StepListItemLabel>
     </StepListItemContainer>
   )
 }
