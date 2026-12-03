@@ -3,7 +3,7 @@
 exports[`Sign Off > handles inputs 1`] = `
 <div>
   <section
-    class="sc-cSHVUG sc-chPdSV gzyvXN"
+    class="sc-kAzzGY sc-kgoBCf ggnQNc"
   >
     <div>
       <h1
@@ -20,49 +20,49 @@ exports[`Sign Off > handles inputs 1`] = `
       </p>
       <form>
         <div
-          class="sc-bwzfXH eYduEM"
+          class="sc-htpNat kveiWo"
         >
           <h3
-            class="bp3-heading sc-bdVaJa bKKufZ"
+            class="bp3-heading sc-bwzfXH gGEPoq sc-bdVaJa cqvxsx"
           >
             Audit Board Member: John Doe
           </h3>
           <label
-            class="sc-htoDjs flCEIS"
+            class="sc-dnqmqq kSLuZR"
             for="[0]"
           >
             Full Name
           </label>
           <input
-            class="sc-dnqmqq joqNgq"
+            class="sc-iwsKbI hdoOFn"
             id="[0]"
             name="[0]"
             value="John Doe"
           />
         </div>
         <div
-          class="sc-bwzfXH eYduEM"
+          class="sc-htpNat kveiWo"
         >
           <h3
-            class="bp3-heading sc-bdVaJa bKKufZ"
+            class="bp3-heading sc-bwzfXH gGEPoq sc-bdVaJa cqvxsx"
           >
             Audit Board Member: Jane Doe
           </h3>
           <label
-            class="sc-htoDjs flCEIS"
+            class="sc-dnqmqq kSLuZR"
             for="[1]"
           >
             Full Name
           </label>
           <input
-            class="sc-dnqmqq joqNgq"
+            class="sc-iwsKbI hdoOFn"
             id="[1]"
             name="[1]"
             value="Jane Doe"
           />
         </div>
         <button
-          class="bp3-button bp3-disabled bp3-loading bp3-intent-primary sc-fjdhpX kZMuMf"
+          class="bp3-button bp3-disabled bp3-loading bp3-intent-primary sc-jzJRlG hHPBsQ"
           disabled=""
           tabindex="-1"
           type="button"
@@ -108,7 +108,7 @@ exports[`Sign Off > handles inputs 1`] = `
 exports[`Sign Off > renders correctly 1`] = `
 <div>
   <section
-    class="sc-cSHVUG sc-chPdSV gzyvXN"
+    class="sc-kAzzGY sc-kgoBCf ggnQNc"
   >
     <div>
       <h1
@@ -125,49 +125,49 @@ exports[`Sign Off > renders correctly 1`] = `
       </p>
       <form>
         <div
-          class="sc-bwzfXH eYduEM"
+          class="sc-htpNat kveiWo"
         >
           <h3
-            class="bp3-heading sc-bdVaJa bKKufZ"
+            class="bp3-heading sc-bwzfXH gGEPoq sc-bdVaJa cqvxsx"
           >
             Audit Board Member: John Doe
           </h3>
           <label
-            class="sc-htoDjs flCEIS"
+            class="sc-dnqmqq kSLuZR"
             for="[0]"
           >
             Full Name
           </label>
           <input
-            class="sc-dnqmqq joqNgq"
+            class="sc-iwsKbI hdoOFn"
             id="[0]"
             name="[0]"
             value=""
           />
         </div>
         <div
-          class="sc-bwzfXH eYduEM"
+          class="sc-htpNat kveiWo"
         >
           <h3
-            class="bp3-heading sc-bdVaJa bKKufZ"
+            class="bp3-heading sc-bwzfXH gGEPoq sc-bdVaJa cqvxsx"
           >
             Audit Board Member: Jane Doe
           </h3>
           <label
-            class="sc-htoDjs flCEIS"
+            class="sc-dnqmqq kSLuZR"
             for="[1]"
           >
             Full Name
           </label>
           <input
-            class="sc-dnqmqq joqNgq"
+            class="sc-iwsKbI hdoOFn"
             id="[1]"
             name="[1]"
             value=""
           />
         </div>
         <button
-          class="bp3-button bp3-disabled bp3-intent-primary sc-fjdhpX kZMuMf"
+          class="bp3-button bp3-disabled bp3-intent-primary sc-jzJRlG hHPBsQ"
           disabled=""
           tabindex="-1"
           type="button"

@@ -16,7 +16,7 @@ import styled from 'styled-components'
 import { Link } from 'react-router-dom'
 import FormButtonBar from '../../../Atoms/Form/FormButtonBar'
 import FormButton from '../../../Atoms/Form/FormButton'
-import H2Title from '../../../Atoms/H2Title'
+import SectionHeading from '../../../Atoms/SectionHeading'
 import { testNumber } from '../../../utilities'
 import { FormSectionDescription } from '../../../Atoms/Form/FormSection'
 import ConfirmLaunch from './ConfirmLaunch'
@@ -66,7 +66,6 @@ import {
   StandardizeContestChoiceNamesDialog,
 } from './StandardizeContestChoiceNamesDialog'
 import { useBatchFilesBundle } from '../../../useBatchFilesBundle'
-import H3Title from '../../../Atoms/H3Title'
 
 const percentFormatter = new Intl.NumberFormat(undefined, {
   style: 'percent',
@@ -248,7 +247,9 @@ const Review: React.FC<IProps> = ({
 
   return (
     <ReviewWrapper>
-      <H2Title>Review &amp; Launch</H2Title>
+      <SectionHeading level={2} size={3}>
+        Review &amp; Launch
+      </SectionHeading>
       <Callout intent="warning">
         <strong>
           Once the audit is launched, you cannot change the audit setup.
@@ -263,9 +264,9 @@ const Review: React.FC<IProps> = ({
       </Callout>
       <br />
       <section>
-        <H3Title>
+        <SectionHeading level={3} size={4}>
           {needsCvrs ? 'Participants & Standardized Contests' : 'Participants'}
-        </H3Title>
+        </SectionHeading>
         <div
           style={{
             display: 'grid',
@@ -299,7 +300,9 @@ const Review: React.FC<IProps> = ({
         </div>
       </section>
       <section>
-        <H3Title>Contests</H3Title>
+        <SectionHeading level={3} size={4}>
+          Contests
+        </SectionHeading>
         {contestNameStandardizations && isContestNameStandardizationNeeded && (
           <>
             {isContestNameStandardizationOutstanding ? (
@@ -517,7 +520,9 @@ const Review: React.FC<IProps> = ({
         ))}
       </section>
       <section>
-        <H3Title>Audit Settings</H3Title>
+        <SectionHeading level={3} size={4}>
+          Audit Settings
+        </SectionHeading>
         <div
           style={{
             display: 'grid',
@@ -561,7 +566,9 @@ const Review: React.FC<IProps> = ({
         </div>
       </section>
       <section>
-        <H3Title>Sample Size</H3Title>
+        <SectionHeading level={3} size={4}>
+          Sample Size
+        </SectionHeading>
         {(() => {
           const { sampleSizes, selected } = sampleSizesQuery.data || {}
 

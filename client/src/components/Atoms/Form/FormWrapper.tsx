@@ -1,6 +1,6 @@
 import React, { ReactNode } from 'react'
 import styled from 'styled-components'
-import H2Title from '../H2Title'
+import SectionHeading from '../SectionHeading'
 
 const StyledFormWrapper = styled.section`
   display: block;
@@ -16,7 +16,11 @@ interface IProps {
 
 const FormWrapper: React.FC<IProps> = ({ children, title }: IProps) => (
   <StyledFormWrapper aria-label={title}>
-    {title && <H2Title>{title}</H2Title>}
+    {title && (
+      <SectionHeading level={2} size={3}>
+        {title}
+      </SectionHeading>
+    )}
     {children}
   </StyledFormWrapper>
 )

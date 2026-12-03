@@ -17,7 +17,7 @@ import { FormSectionDescription } from './Form/FormSection'
 import { ErrorLabel, SuccessLabel } from './Form/_helpers'
 import FormButton from './Form/FormButton'
 import AsyncButton from './AsyncButton'
-import H3Title from './H3Title'
+import Heading from './Heading'
 
 const StyledFileInput = styled(FileInput)`
   .bp3-file-upload-input {
@@ -97,7 +97,11 @@ const CSVFile: React.FC<IProps> = ({
         <form>
           <FormWrapper>
             <div>
-              {title && <H3Title>{title}</H3Title>}
+              {title && (
+                <Heading level={3} size={4}>
+                  {title}
+                </Heading>
+              )}
               <FormSectionDescription>{description}</FormSectionDescription>
             </div>
             {showCvrFileType && (

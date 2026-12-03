@@ -43,7 +43,7 @@ exports[`AA setup flow > renders sidebar when authenticated on /setup 1`] = `
         class="sc-iRbamj gepcrJ"
       >
         <h2
-          class="bp3-heading sc-iwsKbI fNvBEB"
+          class="bp3-heading sc-gZMcBi ekOueY sc-iwsKbI usxVG"
         >
           Audit Setup
         </h2>
@@ -148,16 +148,16 @@ exports[`AA setup flow > renders sidebar when authenticated on /setup 1`] = `
       >
         <section
           aria-label="Participants"
-          class="sc-gZMcBi bkEddA"
+          class="sc-gqjmRU bpifYU"
         >
           <h2
-            class="bp3-heading sc-iwsKbI fNvBEB"
+            class="bp3-heading sc-gZMcBi ekOueY sc-iwsKbI usxVG"
           >
             Participants
           </h2>
           <form>
             <section
-              class="sc-gZMcBi bkEddA"
+              class="sc-gqjmRU bpifYU"
             >
               <div>
                 <div
