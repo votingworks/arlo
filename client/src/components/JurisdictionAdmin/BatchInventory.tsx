@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react'
-import { H2, Button, H4, Checkbox, HTMLSelect } from '@blueprintjs/core'
+import { Button, Checkbox, HTMLSelect } from '@blueprintjs/core'
 import {
   useQueryClient,
   useMutation,
@@ -11,6 +11,7 @@ import styled from 'styled-components'
 import { useParams, Link } from 'react-router-dom'
 import { Wrapper, Inner } from '../Atoms/Wrapper'
 import FileUpload from '../Atoms/FileUpload'
+import Heading from '../Atoms/Heading'
 import { fetchApi } from '../../utils/api'
 import AsyncButton from '../Atoms/AsyncButton'
 import { CvrFileType, FileProcessingStatus } from '../useCSV'
@@ -302,6 +303,7 @@ const UploadElectionResultsStep: React.FC<{
           <StepPanelColumn>
             <FileUpload
               title="Cast Vote Records (CVR)"
+              headingLevel={2}
               {...cvrUpload}
               acceptFileTypes={['csv']}
             />
@@ -309,6 +311,7 @@ const UploadElectionResultsStep: React.FC<{
           <StepPanelColumn>
             <FileUpload
               title="Tabulator Status"
+              headingLevel={2}
               {...tabulatorStatusUpload}
               acceptFileTypes={['xml']}
               uploadDisabled={!isUploaded(cvrUpload)}
@@ -321,6 +324,7 @@ const UploadElectionResultsStep: React.FC<{
           <StepPanelColumn>
             <FileUpload
               title="Cast Vote Records (CVR)"
+              headingLevel={2}
               {...cvrUpload}
               acceptFileTypes={['csv', 'zip']}
             />
@@ -332,6 +336,7 @@ const UploadElectionResultsStep: React.FC<{
           <StepPanelColumn>
             <FileUpload
               title="Cast Vote Records (CVR)"
+              headingLevel={2}
               {...cvrUpload}
               acceptFileTypes={['zip']}
             />
@@ -343,6 +348,7 @@ const UploadElectionResultsStep: React.FC<{
           <StepPanelColumn>
             <FileUpload
               title="Cast Vote Records (CVR)"
+              headingLevel={2}
               {...cvrUpload}
               acceptFileTypes={['zip']}
             />
@@ -461,7 +467,9 @@ const DownloadAuditFilesStep: React.FC<{
           alignItems="center"
           style={{ maxWidth: '50%' }}
         >
-          <H4>Batch Audit File Preparation Complete</H4>
+          <Heading level={2} size={4}>
+            Batch Audit File Preparation Complete
+          </Heading>
           {showBallotManifest ? (
             <p style={{ marginBottom: '15px' }}>
               Next, download the Ballot Manifest and Candidate Totals by Batch
@@ -575,7 +583,9 @@ const BatchInventorySteps: React.FC<{
     <Wrapper>
       <Inner withTopPadding flexDirection="column">
         <HeadingRow>
-          <H2>Batch Audit File Preparation Tool</H2>
+          <Heading level={1} size={2}>
+            Batch Audit File Preparation Tool
+          </Heading>
           <LinkButton
             minimal
             to={`/election/${electionId}/jurisdiction/${jurisdictionId}`}

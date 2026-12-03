@@ -46,6 +46,7 @@ const TestFileUpload = ({
   return (
     <FileUpload
       title="Test File"
+      headingLevel={2}
       {...fileUpload}
       acceptFileTypes={['csv']}
       {...props}

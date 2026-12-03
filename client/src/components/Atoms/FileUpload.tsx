@@ -1,8 +1,9 @@
 import React from 'react'
-import { H5, FileInput, Button, Callout, AnchorButton } from '@blueprintjs/core'
+import { FileInput, Button, Callout, AnchorButton } from '@blueprintjs/core'
 import { useForm } from 'react-hook-form'
 import styled from 'styled-components'
 import StatusTag from './StatusTag'
+import Heading, { HeadingLevel } from './Heading'
 import { IFileUpload } from '../useFileUpload'
 import AsyncButton from './AsyncButton'
 import { assert } from '../utilities'
@@ -20,6 +21,7 @@ const buttonAndTagWidth = '115px' // Wide enough for the longest text
 
 export interface IFileUploadProps extends IFileUpload {
   title: string
+  headingLevel: HeadingLevel
   acceptFileTypes: ('csv' | 'zip' | 'xml')[]
   allowMultipleFiles?: boolean
   uploadDisabled?: boolean
@@ -30,6 +32,7 @@ export interface IFileUploadProps extends IFileUpload {
 
 const FileUpload: React.FC<IFileUploadProps> = ({
   title,
+  headingLevel,
   uploadedFile,
   uploadFiles,
   uploadProgress,
@@ -110,7 +113,9 @@ const FileUpload: React.FC<IFileUploadProps> = ({
       {/* Set a height so that the height doesn't change based on the status tag
       being present or not */}
       <Row style={{ height: '20px' }}>
-        <H5 style={{ marginBottom: 0 }}>{title}</H5>
+        <Heading level={headingLevel} size={5} style={{ marginBottom: 0 }}>
+          {title}
+        </Heading>
         {statusTag}
       </Row>
       {processing?.error && (
