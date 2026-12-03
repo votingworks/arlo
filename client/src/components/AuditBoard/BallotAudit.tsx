@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import styled from 'styled-components'
-import { Button, Colors, H3, H4, TextArea } from '@blueprintjs/core'
+import { Button, Colors, H3, TextArea } from '@blueprintjs/core'
 import {
   BallotRow,
   ContestCard,
@@ -8,10 +8,10 @@ import {
   BlockCheckboxes,
   LeftCheckboxes,
   RightCheckboxes,
-  SubTitle,
   FlushDivider,
 } from './Atoms'
 import FormButton from '../Atoms/Form/FormButton'
+import Heading from '../Atoms/Heading'
 import { Interpretation, IContest } from '../../types'
 import { IBallot } from '../JurisdictionAdmin/useBallots'
 import BlockCheckbox from './BlockCheckbox'
@@ -29,9 +29,17 @@ const BallotMainRow = styled.div`
   gap: 10px;
 `
 
-const BallotRowValue = styled(H4)`
-  margin-bottom: 0;
+const BallotRowLabel = styled.div`
   color: ${Colors.BLACK};
+  font-size: 16px;
+  line-height: 19px;
+`
+
+const BallotRowValue = styled.div`
+  color: ${Colors.BLACK};
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 21px;
 `
 
 const NotFoundButton = styled(Button)`
@@ -129,27 +137,27 @@ const BallotAudit: React.FC<IProps> = ({
       <BallotMainRow>
         {ballot.batch.container && (
           <div>
-            <SubTitle>Container</SubTitle>
+            <BallotRowLabel>Container</BallotRowLabel>
             <BallotRowValue>{ballot.batch.container}</BallotRowValue>
           </div>
         )}
         {ballot.batch.tabulator && (
           <div>
-            <SubTitle>Tabulator</SubTitle>
+            <BallotRowLabel>Tabulator</BallotRowLabel>
             <BallotRowValue>{ballot.batch.tabulator}</BallotRowValue>
           </div>
         )}
         <div>
-          <SubTitle>Batch</SubTitle>
+          <BallotRowLabel>Batch</BallotRowLabel>
           <BallotRowValue>{ballot.batch.name}</BallotRowValue>
         </div>
         <div>
-          <SubTitle>Ballot Number</SubTitle>
+          <BallotRowLabel>Ballot Number</BallotRowLabel>
           <BallotRowValue>{ballot.position}</BallotRowValue>
         </div>
         {ballot.imprintedId !== undefined && (
           <div>
-            <SubTitle>Imprinted ID</SubTitle>
+            <BallotRowLabel>Imprinted ID</BallotRowLabel>
             <BallotRowValue>{ballot.imprintedId}</BallotRowValue>
           </div>
         )}
@@ -169,7 +177,9 @@ const BallotAudit: React.FC<IProps> = ({
       <FlushDivider />
       <BallotRow>
         <div className="ballot-main">
-          <SubTitle>Ballot Contests</SubTitle>
+          <Heading level={2} size={4}>
+            Ballot Contests
+          </Heading>
           <form>
             {contests.map((contest, i) => (
               <BallotAuditContest

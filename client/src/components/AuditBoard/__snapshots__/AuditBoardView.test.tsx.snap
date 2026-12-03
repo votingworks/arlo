@@ -111,53 +111,53 @@ exports[`AuditBoardView > ballot interaction > renders ballot route 1`] = `
                     All Ballots
                   </span>
                 </button>
-                <h3
-                  class="bp3-heading sc-gPWkxV bZuVrO"
+                <h1
+                  class="bp3-heading sc-gPWkxV bZuVrO sc-htoDjs dNqvNx"
                 >
                   Audit Ballot Selections
-                </h3>
+                </h1>
               </div>
               <div
                 class="bp3-divider sc-bnXvFD iRnALD"
               />
               <div
-                class="sc-bHwgHz qkndO"
+                class="sc-TFwJa jueUmE"
               >
                 <div>
-                  <h5
-                    class="bp3-heading sc-fjmCvl eFkjRc"
+                  <div
+                    class="sc-bHwgHz lcmRML"
                   >
                     Tabulator
-                  </h5>
-                  <h4
-                    class="bp3-heading sc-krDsej hhDRQQ"
+                  </div>
+                  <div
+                    class="sc-krDsej hbUwQH"
                   >
                     11
-                  </h4>
+                  </div>
                 </div>
                 <div>
-                  <h5
-                    class="bp3-heading sc-fjmCvl eFkjRc"
+                  <div
+                    class="sc-bHwgHz lcmRML"
                   >
                     Batch
-                  </h5>
-                  <h4
-                    class="bp3-heading sc-krDsej hhDRQQ"
+                  </div>
+                  <div
+                    class="sc-krDsej hbUwQH"
                   >
                     0003-04-Precinct 19 (Jonesboro Fire Department)
-                  </h4>
+                  </div>
                 </div>
                 <div>
-                  <h5
-                    class="bp3-heading sc-fjmCvl eFkjRc"
+                  <div
+                    class="sc-bHwgHz lcmRML"
                   >
                     Ballot Number
-                  </h5>
-                  <h4
-                    class="bp3-heading sc-krDsej hhDRQQ"
+                  </div>
+                  <div
+                    class="sc-krDsej hbUwQH"
                   >
                     2112
-                  </h4>
+                  </div>
                 </div>
                 <div>
                   <button
@@ -181,11 +181,11 @@ exports[`AuditBoardView > ballot interaction > renders ballot route 1`] = `
                 <div
                   class="ballot-main"
                 >
-                  <h5
-                    class="bp3-heading sc-fjmCvl eFkjRc"
+                  <h2
+                    class="bp3-heading sc-htoDjs bkrdXa"
                   >
                     Ballot Contests
-                  </h5>
+                  </h2>
                   <form>
                     <div
                       class="sc-fhYwyz bEUacH"
@@ -202,7 +202,7 @@ exports[`AuditBoardView > ballot interaction > renders ballot route 1`] = `
                             Contest 1
                           </h3>
                           <label
-                            class="bp3-control bp3-checkbox sc-TFwJa bYPgPv"
+                            class="bp3-control bp3-checkbox sc-fjmCvl jFsshK"
                           >
                             <input
                               type="checkbox"
@@ -218,7 +218,7 @@ exports[`AuditBoardView > ballot interaction > renders ballot route 1`] = `
                             </span>
                           </label>
                           <label
-                            class="bp3-control bp3-checkbox sc-TFwJa bYPgPv"
+                            class="bp3-control bp3-checkbox sc-fjmCvl jFsshK"
                           >
                             <input
                               type="checkbox"
@@ -238,7 +238,7 @@ exports[`AuditBoardView > ballot interaction > renders ballot route 1`] = `
                           class="sc-hGoxap lmptzZ"
                         >
                           <label
-                            class="bp3-control bp3-checkbox sc-TFwJa bYPgPv"
+                            class="bp3-control bp3-checkbox sc-fjmCvl jFsshK"
                           >
                             <input
                               type="checkbox"
@@ -254,7 +254,7 @@ exports[`AuditBoardView > ballot interaction > renders ballot route 1`] = `
                             </span>
                           </label>
                           <label
-                            class="bp3-control bp3-checkbox sc-TFwJa bYPgPv"
+                            class="bp3-control bp3-checkbox sc-fjmCvl jFsshK"
                           >
                             <input
                               type="checkbox"
@@ -270,7 +270,7 @@ exports[`AuditBoardView > ballot interaction > renders ballot route 1`] = `
                             </span>
                           </label>
                           <label
-                            class="bp3-control bp3-checkbox sc-TFwJa bYPgPv"
+                            class="bp3-control bp3-checkbox sc-fjmCvl jFsshK"
                           >
                             <input
                               type="checkbox"
@@ -308,7 +308,7 @@ exports[`AuditBoardView > ballot interaction > renders ballot route 1`] = `
                             Contest 2
                           </h3>
                           <label
-                            class="bp3-control bp3-checkbox sc-TFwJa bYPgPv"
+                            class="bp3-control bp3-checkbox sc-fjmCvl jFsshK"
                           >
                             <input
                               type="checkbox"
@@ -324,7 +324,7 @@ exports[`AuditBoardView > ballot interaction > renders ballot route 1`] = `
                             </span>
                           </label>
                           <label
-                            class="bp3-control bp3-checkbox sc-TFwJa bYPgPv"
+                            class="bp3-control bp3-checkbox sc-fjmCvl jFsshK"
                           >
                             <input
                               type="checkbox"
@@ -344,7 +344,7 @@ exports[`AuditBoardView > ballot interaction > renders ballot route 1`] = `
                           class="sc-hGoxap lmptzZ"
                         >
                           <label
-                            class="bp3-control bp3-checkbox sc-TFwJa bYPgPv"
+                            class="bp3-control bp3-checkbox sc-fjmCvl jFsshK"
                           >
                             <input
                               type="checkbox"
@@ -360,7 +360,7 @@ exports[`AuditBoardView > ballot interaction > renders ballot route 1`] = `
                             </span>
                           </label>
                           <label
-                            class="bp3-control bp3-checkbox sc-TFwJa bYPgPv"
+                            class="bp3-control bp3-checkbox sc-fjmCvl jFsshK"
                           >
                             <input
                               type="checkbox"
@@ -376,7 +376,7 @@ exports[`AuditBoardView > ballot interaction > renders ballot route 1`] = `
                             </span>
                           </label>
                           <label
-                            class="bp3-control bp3-checkbox sc-TFwJa bYPgPv"
+                            class="bp3-control bp3-checkbox sc-fjmCvl jFsshK"
                           >
                             <input
                               type="checkbox"
@@ -432,11 +432,11 @@ exports[`AuditBoardView > ballot interaction > renders ballot route 1`] = `
             <div
               class="sc-fONwsr fIhBBm"
             >
-              <h4
-                class="bp3-heading"
+              <h2
+                class="bp3-heading sc-htoDjs bkrdXa"
               >
                 Instructions
-              </h4>
+              </h2>
               <ol
                 class="bp3-list sc-hmXxxW ffXgvC"
               >

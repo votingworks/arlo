@@ -1,9 +1,10 @@
 import React from 'react'
-import { H3, H4, Colors, OL } from '@blueprintjs/core'
+import { Colors, OL } from '@blueprintjs/core'
 import styled from 'styled-components'
 import { Redirect } from 'react-router-dom'
 import { toast } from 'react-toastify'
 import LinkButton from '../Atoms/LinkButton'
+import Heading from '../Atoms/Heading'
 import BallotAudit from './BallotAudit'
 import {
   ballotInterpretationFromFormState,
@@ -20,7 +21,7 @@ import { Inner } from '../Atoms/Wrapper'
 import { useConfirm, Confirm } from '../Atoms/Confirm'
 import { IBallot } from '../JurisdictionAdmin/useBallots'
 
-const TopH3 = styled(H3)`
+const PageTitle = styled(Heading)`
   display: inline-block;
   margin-bottom: 0;
   margin-left: 20px;
@@ -249,7 +250,9 @@ const Ballot: React.FC<IProps> = ({
                 <SmallButton to={home} minimal icon="caret-left">
                   All Ballots
                 </SmallButton>
-                <TopH3>Audit Ballot Selections</TopH3>
+                <PageTitle level={1} size={3}>
+                  Audit Ballot Selections
+                </PageTitle>
               </TopRow>
               <FlushDivider />
               <BallotAudit
@@ -263,7 +266,9 @@ const Ballot: React.FC<IProps> = ({
               <Confirm {...confirmProps} />
             </BallotWrapper>
             <InstructionsWrapper>
-              <H4>Instructions</H4>
+              <Heading level={2} size={4}>
+                Instructions
+              </Heading>
               <InstructionsList>
                 <li>
                   Confirm that you are looking at the correct ballot for the
