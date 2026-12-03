@@ -7,8 +7,6 @@ import {
   ButtonGroup,
   Classes,
   Colors,
-  H4,
-  H5,
   HTMLTable,
   Menu,
   MenuItem,
@@ -19,19 +17,12 @@ import {
 } from '@blueprintjs/core'
 import { SubmitHandler, useForm } from 'react-hook-form'
 
+import Heading from '../../../Atoms/Heading'
 import { ButtonRow } from '../../../Atoms/Layout'
 import { Detail } from '../../../Atoms/ListAndDetail'
 import { IBatch, IBatchResultTallySheet } from '../../useBatchResults'
 import { IContest } from '../../../../types'
 import { sum } from '../../../../utils/number'
-
-const BatchName = styled(H4)`
-  &.${Classes.HEADING} {
-    /* Match the height of the batch search bar such that the batch name and search bar are
-       vertically middle aligned */
-    line-height: 30px;
-  }
-`
 
 const BatchNameRow = styled.div`
   align-items: flex-start;
@@ -102,12 +93,6 @@ const BatchResultTallySheetTable = styled(HTMLTable).attrs({
   &.${Classes.HTML_TABLE} input[type='number'] {
     /* stylelint-disable-next-line property-no-vendor-prefix */
     -moz-appearance: textfield;
-  }
-`
-
-const ContestName = styled(H5)`
-  &.${Classes.HEADING} {
-    margin: 0;
   }
 `
 
@@ -336,7 +321,15 @@ const BatchDetail: React.FC<IBatchDetailProps> = ({
   return (
     <Detail>
       <BatchNameRow>
-        <BatchName>{batch.name}</BatchName>
+        <Heading
+          level={3}
+          size={4}
+          // Match the height of the batch search bar such that the batch name and search bar are
+          // vertically middle aligned
+          style={{ lineHeight: '30px' }}
+        >
+          {batch.name}
+        </Heading>
         {sheets.length > 1 && (
           <AddSheetButton
             disabled={areResultsFinalized || isEditing || isRemovingSheet}
@@ -534,7 +527,9 @@ const BatchResultTallySheet: React.FC<IBatchResultTallySheetProps> = ({
             <thead>
               <tr>
                 <th>
-                  <ContestName>{contest.name}</ContestName>
+                  <Heading level={4} size={5} style={{ margin: 0 }}>
+                    {contest.name}
+                  </Heading>
                 </th>
               </tr>
               <tr>

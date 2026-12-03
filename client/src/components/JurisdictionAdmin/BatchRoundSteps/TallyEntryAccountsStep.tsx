@@ -1,6 +1,5 @@
 import React, { useState } from 'react'
 import {
-  H5,
   Button,
   InputGroup,
   Card,
@@ -17,6 +16,7 @@ import { useForm, Controller } from 'react-hook-form'
 import styled from 'styled-components'
 import { IJurisdiction, IMember } from '../../UserContext'
 import { StepPanel, StepPanelColumn, StepActions } from '../../Atoms/Steps'
+import Heading from '../../Atoms/Heading'
 import LinkButton from '../../Atoms/LinkButton'
 import { fetchApi, ApiError } from '../../../utils/api'
 import AsyncButton from '../../Atoms/AsyncButton'
@@ -149,7 +149,9 @@ const TurnOnTallyEntryAccountsPrompt: React.FC<
   return (
     <StepPanel style={{ alignItems: 'center' }}>
       <div style={{ width: '450px' }}>
-        <H5>Do you want to set up tally entry accounts?</H5>
+        <Heading level={3} size={5}>
+          Do you want to set up tally entry accounts?
+        </Heading>
         <p>
           If you want to have multiple people entering tallies at the same time,
           set up tally entry accounts for them. Otherwise, use your account to
@@ -355,7 +357,9 @@ const ManageTallyEntryAccounts: React.FC<IManageTallyEntryAccountsProps> = ({
   return (
     <StepPanel>
       <StepPanelColumn>
-        <H5>Share Tally Entry Login Link</H5>
+        <Heading level={3} size={5}>
+          Share Tally Entry Login Link
+        </Heading>
         <div style={{ marginBottom: '10px' }}>
           <InputGroup readOnly value={loginLinkUrl} fill />
         </div>
@@ -380,7 +384,9 @@ const ManageTallyEntryAccounts: React.FC<IManageTallyEntryAccountsProps> = ({
         </ButtonRow>
       </StepPanelColumn>
       <StepPanelColumn>
-        <H5>Confirm Tally Entry Accounts</H5>
+        <Heading level={3} size={5}>
+          Confirm Tally Entry Accounts
+        </Heading>
         {loginRequests.length === 0 ? (
           <Card>
             <p>
