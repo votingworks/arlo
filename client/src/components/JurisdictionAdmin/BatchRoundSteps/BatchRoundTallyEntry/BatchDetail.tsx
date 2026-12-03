@@ -17,7 +17,7 @@ import {
 } from '@blueprintjs/core'
 import { SubmitHandler, useForm } from 'react-hook-form'
 
-import Heading from '../../../Atoms/Heading'
+import Heading, { HeadingLevel } from '../../../Atoms/Heading'
 import { ButtonRow } from '../../../Atoms/Layout'
 import { Detail } from '../../../Atoms/ListAndDetail'
 import { IBatch, IBatchResultTallySheet } from '../../useBatchResults'
@@ -164,6 +164,7 @@ interface IBatchDetailProps {
   areResultsFinalized: boolean
   batch: IBatch
   contests: IContest[]
+  headingLevel: HeadingLevel
   isEditing: boolean
   roundNum: number
   saveBatchResults: (
@@ -180,6 +181,7 @@ const BatchDetail: React.FC<IBatchDetailProps> = ({
   areResultsFinalized,
   batch,
   contests,
+  headingLevel,
   isEditing,
   roundNum,
   saveBatchResults,
@@ -322,7 +324,7 @@ const BatchDetail: React.FC<IBatchDetailProps> = ({
     <Detail>
       <BatchNameRow>
         <Heading
-          level={3}
+          level={headingLevel}
           size={4}
           // Match the height of the batch search bar such that the batch name and search bar are
           // vertically middle aligned
@@ -376,6 +378,7 @@ const BatchDetail: React.FC<IBatchDetailProps> = ({
         disableEditing={disableEditing}
         discardNewAndUnsavedSheet={discardNewAndUnsavedSheet}
         enableEditing={enableEditing}
+        headingLevel={(headingLevel + 1) as HeadingLevel}
         isEditing={isEditing}
         isRemovingSheet={isRemovingSheet}
         key={selectedTabId}
@@ -400,6 +403,7 @@ interface IBatchResultTallySheetProps {
   disableEditing: () => void
   discardNewAndUnsavedSheet: () => void
   enableEditing: () => void
+  headingLevel: HeadingLevel
   isEditing: boolean
   isRemovingSheet: boolean
   newAndUnsavedSheetId: string | null
@@ -424,6 +428,7 @@ const BatchResultTallySheet: React.FC<IBatchResultTallySheetProps> = ({
   disableEditing,
   discardNewAndUnsavedSheet,
   enableEditing,
+  headingLevel,
   isEditing,
   isRemovingSheet,
   newAndUnsavedSheetId,
@@ -527,7 +532,7 @@ const BatchResultTallySheet: React.FC<IBatchResultTallySheetProps> = ({
             <thead>
               <tr>
                 <th>
-                  <Heading level={4} size={5} style={{ margin: 0 }}>
+                  <Heading level={headingLevel} size={5} style={{ margin: 0 }}>
                     {contest.name}
                   </Heading>
                 </th>

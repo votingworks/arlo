@@ -15,12 +15,12 @@ const Panel = styled(StepPanel)`
   border-top: 1px solid ${Colors.LIGHT_GRAY2}; /* Match ListAndDetail */
   border-bottom: 1px solid ${Colors.LIGHT_GRAY2};
   justify-content: start;
+  height: auto;
 
   .${Classes.CALLOUT} {
     border-radius: 0;
     border-bottom: 1px solid ${Colors.LIGHT_GRAY2};
   }
-  height: auto;
 `
 
 interface IEnterTalliesStepProps {
@@ -101,6 +101,7 @@ const EnterTalliesStep: React.FC<IEnterTalliesStepProps> = ({
           )}
           <BatchRoundTallyEntry
             electionId={jurisdiction.election.id}
+            headingLevel={3}
             jurisdictionId={jurisdiction.id}
             roundId={round.id}
           />

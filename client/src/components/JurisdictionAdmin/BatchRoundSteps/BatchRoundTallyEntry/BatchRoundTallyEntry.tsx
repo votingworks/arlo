@@ -18,15 +18,18 @@ import {
   ListSearchNoResults,
 } from '../../../Atoms/ListAndDetail'
 import { useDebounce } from '../../../../utils/debounce'
+import { HeadingLevel } from '../../../Atoms/Heading'
 
 interface IProps {
   electionId: string
+  headingLevel: HeadingLevel
   jurisdictionId: string
   roundId: string
 }
 
 const BatchRoundTallyEntry: React.FC<IProps> = ({
   electionId,
+  headingLevel,
   jurisdictionId,
   roundId,
 }) => {
@@ -50,6 +53,7 @@ const BatchRoundTallyEntry: React.FC<IProps> = ({
       batches={batches}
       contests={contests}
       electionId={electionId}
+      headingLevel={headingLevel}
       jurisdictionId={jurisdictionId}
       roundId={roundId}
       roundNum={roundNum}
@@ -62,6 +66,7 @@ interface IBatchRoundTallyEntryContentProps {
   batches: IBatch[]
   contests: IContest[]
   electionId: string
+  headingLevel: HeadingLevel
   jurisdictionId: string
   roundId: string
   roundNum: number
@@ -74,6 +79,7 @@ const BatchRoundTallyEntryContent: React.FC<
   batches,
   contests,
   electionId,
+  headingLevel,
   jurisdictionId,
   roundId,
   roundNum,
@@ -154,6 +160,7 @@ const BatchRoundTallyEntryContent: React.FC<
         contests={contests.filter(contest =>
           selectedBatch.contestIdsToAudit.includes(contest.id)
         )}
+        headingLevel={headingLevel}
         isEditing={isEditing}
         key={selectedBatch.id}
         roundNum={roundNum}

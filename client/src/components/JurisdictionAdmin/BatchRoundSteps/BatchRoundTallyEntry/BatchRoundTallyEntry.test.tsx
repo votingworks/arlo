@@ -61,6 +61,7 @@ const renderComponent = () =>
     <QueryClientProvider client={createQueryClient()}>
       <BatchRoundTallyEntry
         electionId="1"
+        headingLevel={3}
         jurisdictionId="1"
         roundId="round-1"
       />
