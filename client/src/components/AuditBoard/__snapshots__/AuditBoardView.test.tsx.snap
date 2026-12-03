@@ -605,12 +605,12 @@ exports[`AuditBoardView > ballot interaction > renders board table with ballots 
           <div
             class="sc-cbkKFq jOZyOQ"
           >
-            <h3
-              class="bp3-heading"
+            <h1
+              class="bp3-heading sc-htoDjs dNqvNx"
             >
               Ballots for 
               Audit Board #1
-            </h3>
+            </h1>
             <div
               class="sc-krvtoX cLMSyS"
             >
@@ -2747,11 +2747,11 @@ exports[`AuditBoardView > ballot interaction > renders board table with ballots 
           <div
             class="sc-fYiAbW cVavGr"
           >
-            <h4
-              class="bp3-heading"
+            <h2
+              class="bp3-heading sc-htoDjs bkrdXa"
             >
               Instructions
-            </h4>
+            </h2>
             <ol
               class="bp3-list sc-eerKOB koAbpa"
             >
@@ -2895,12 +2895,12 @@ exports[`AuditBoardView > ballot interaction > renders board table with no audit
           <div
             class="sc-cbkKFq jOZyOQ"
           >
-            <h3
-              class="bp3-heading"
+            <h1
+              class="bp3-heading sc-htoDjs dNqvNx"
             >
               Ballots for 
               Audit Board #1
-            </h3>
+            </h1>
             <div
               class="sc-krvtoX cLMSyS"
             >
@@ -4659,11 +4659,11 @@ exports[`AuditBoardView > ballot interaction > renders board table with no audit
           <div
             class="sc-fYiAbW cVavGr"
           >
-            <h4
-              class="bp3-heading"
+            <h2
+              class="bp3-heading sc-htoDjs bkrdXa"
             >
               Instructions
-            </h4>
+            </h2>
             <ol
               class="bp3-list sc-eerKOB koAbpa"
             >
@@ -4807,12 +4807,12 @@ exports[`AuditBoardView > ballot interaction > renders board table with no ballo
           <div
             class="sc-cbkKFq jOZyOQ"
           >
-            <h3
-              class="bp3-heading"
+            <h1
+              class="bp3-heading sc-htoDjs dNqvNx"
             >
               Ballots for 
               Audit Board #1
-            </h3>
+            </h1>
             <div
               class="sc-krvtoX cLMSyS"
             >
@@ -4992,11 +4992,11 @@ exports[`AuditBoardView > ballot interaction > renders board table with no ballo
           <div
             class="sc-fYiAbW cVavGr"
           >
-            <h4
-              class="bp3-heading"
+            <h2
+              class="bp3-heading sc-htoDjs bkrdXa"
             >
               Instructions
-            </h4>
+            </h2>
             <ol
               class="bp3-list sc-eerKOB koAbpa"
             >
@@ -5140,12 +5140,12 @@ exports[`AuditBoardView > member form > submits, goes to ballot table, and heade
           <div
             class="sc-cbkKFq jOZyOQ"
           >
-            <h3
-              class="bp3-heading"
+            <h1
+              class="bp3-heading sc-htoDjs dNqvNx"
             >
               Ballots for 
               Audit Board #1
-            </h3>
+            </h1>
             <div
               class="sc-krvtoX cLMSyS"
             >
@@ -7282,11 +7282,11 @@ exports[`AuditBoardView > member form > submits, goes to ballot table, and heade
           <div
             class="sc-fYiAbW cVavGr"
           >
-            <h4
-              class="bp3-heading"
+            <h2
+              class="bp3-heading sc-htoDjs bkrdXa"
             >
               Instructions
-            </h4>
+            </h2>
             <ol
               class="bp3-list sc-eerKOB koAbpa"
             >

@@ -1,8 +1,9 @@
 import React from 'react'
 import styled from 'styled-components'
-import { H3, H4, Colors, OL, Icon } from '@blueprintjs/core'
+import { Colors, OL, Icon } from '@blueprintjs/core'
 import { Column } from 'react-table'
 import { Table } from '../Atoms/Table'
+import Heading from '../Atoms/Heading'
 import { Inner } from '../Atoms/Wrapper'
 import { BallotStatus } from '../../types'
 import LinkButton from '../Atoms/LinkButton'
@@ -275,7 +276,9 @@ const BoardTable: React.FC<IProps> = ({ boardName, ballots, url }: IProps) => {
       <Inner>
         <ContentWrapper>
           <TableWrapper>
-            <H3>Ballots for {boardName}</H3>
+            <Heading level={1} size={3}>
+              Ballots for {boardName}
+            </Heading>
             <InnerTableWrapper>
               <Table data={ballots} columns={columns} />
             </InnerTableWrapper>
@@ -289,7 +292,9 @@ const BoardTable: React.FC<IProps> = ({ boardName, ballots, url }: IProps) => {
             </SubmitBallotButton>
           </TableWrapper>
           <InstructionsWrapper>
-            <H4>Instructions</H4>
+            <Heading level={2} size={4}>
+              Instructions
+            </Heading>
             <InstructionsList>
               <li>
                 Locate and retrieve the list of ballots to audit from storage.
