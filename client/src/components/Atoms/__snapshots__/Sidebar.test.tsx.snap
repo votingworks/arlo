@@ -3,10 +3,10 @@
 exports[`Sidebar > renders all options 1`] = `
 <div>
   <div
-    class="sc-bwzfXH gPyCT"
+    class="sc-htpNat liMOMt"
   >
     <h2
-      class="bp3-heading sc-bdVaJa jWWgSF"
+      class="bp3-heading sc-bwzfXH gGEPoq sc-bdVaJa dkEkBe"
     >
       Test Sidebar
     </h2>

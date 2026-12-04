@@ -1,7 +1,7 @@
 import React from 'react'
 import styled from 'styled-components'
 import { Menu, IMenuItemProps } from '@blueprintjs/core'
-import H2Title from './H2Title'
+import SectionHeading from './SectionHeading'
 
 const Wrapper = styled.div`
   margin-right: 30px;
@@ -34,7 +34,9 @@ interface IProps {
 
 const Sidebar: React.FC<IProps> = ({ menuItems, title }) => (
   <Wrapper>
-    <H2Title>{title}</H2Title>
+    <SectionHeading level={2} size={3}>
+      {title}
+    </SectionHeading>
     <nav aria-label={`${title} navigation`}>
       <Menu>
         {menuItems.map((item, i) => {

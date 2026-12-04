@@ -10,7 +10,7 @@ import {
   Spinner,
   Tooltip,
 } from '@blueprintjs/core'
-import H2Title from '../../Atoms/H2Title'
+import SectionHeading from '../../Atoms/SectionHeading'
 import {
   JurisdictionRoundStatus,
   IJurisdiction,
@@ -856,7 +856,9 @@ const Progress: React.FC<IProgressProps> = ({
 
   return (
     <Wrapper>
-      <H2Title>Audit Progress</H2Title>
+      <SectionHeading level={2} size={3}>
+        Audit Progress
+      </SectionHeading>
       {jurisdictions && auditSettings.state && (
         <ProgressMap
           stateAbbreviation={auditSettings.state}

@@ -192,7 +192,7 @@ describe('RoundManagement', () => {
         round: roundMocks.incomplete,
       })
 
-      await screen.findByRole('heading', { name: 'Prepare Batches' })
+      await screen.findByRole('link', { name: 'Prepare Batches' })
       // Tested further in BatchRoundSteps.test.tsx
 
       screen.getByText(/Jurisdiction One/)

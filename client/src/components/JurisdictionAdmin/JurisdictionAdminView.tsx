@@ -1,7 +1,8 @@
 import React from 'react'
 import { useParams } from 'react-router-dom'
-import { H4, Card, Callout } from '@blueprintjs/core'
+import { Card, Callout } from '@blueprintjs/core'
 import { Wrapper, Inner } from '../Atoms/Wrapper'
+import Heading from '../Atoms/Heading'
 import useRoundsJurisdictionAdmin from './useRoundsJurisdictionAdmin'
 import {
   useBallotManifest,
@@ -107,7 +108,9 @@ const JurisdictionAdminView: React.FC = () => {
             {isBatchComparison && batchInventoryConfig && (
               <Card elevation={1}>
                 <section aria-label="batch audit file preparation tool">
-                  <H4>Batch Audit File Preparation Tool</H4>
+                  <Heading level={3} size={4}>
+                    Batch Audit File Preparation Tool
+                  </Heading>
                   <p>
                     Create your{' '}
                     {batchInventoryConfig.showBallotManifest

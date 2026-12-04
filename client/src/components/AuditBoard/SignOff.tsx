@@ -42,6 +42,7 @@ const SignOff: React.FC<IProps> = ({ auditBoard, submitSignoff }) => {
                 <FormSection
                   key={member.name}
                   label={`Audit Board Member: ${member.name}`}
+                  headingLevel={2}
                 >
                   <LabelText htmlFor={`[${i}]`}>Full Name</LabelText>
                   <NameField name={`[${i}]`} id={`[${i}]`} />

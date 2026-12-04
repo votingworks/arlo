@@ -29,7 +29,7 @@ import { useConfirm, Confirm } from '../Atoms/Confirm'
 import AuditBoardsTable from '../AuditAdmin/Progress/AuditBoardsTable'
 import Breadcrumbs from './Breadcrumbs'
 import { Column, Row, Table } from './shared'
-import H2Title from '../Atoms/H2Title'
+import SectionHeading from '../Atoms/SectionHeading'
 
 const BatchForm = styled.form`
   display: flex;
@@ -343,7 +343,9 @@ const Jurisdiction = ({
         <Column>
           {election.auditType !== 'BATCH_COMPARISON' && (
             <>
-              <H2Title>Current Round Audit Boards</H2Title>
+              <SectionHeading level={2} size={3}>
+                Current Round Audit Boards
+              </SectionHeading>
               {auditBoards.length === 0 ? (
                 <p>The jurisdiction hasn&apos;t created audit boards yet.</p>
               ) : (
@@ -362,7 +364,9 @@ const Jurisdiction = ({
           )}
           {election.auditType === 'BALLOT_POLLING' && !election.online && (
             <>
-              <H2Title>Offline Results</H2Title>
+              <SectionHeading level={2} size={3}>
+                Offline Results
+              </SectionHeading>
               {recordedResultsAt ? (
                 <>
                   <p>
@@ -383,13 +387,17 @@ const Jurisdiction = ({
           )}
           {election.auditType === 'BATCH_COMPARISON' && batches.isSuccess && (
             <>
-              <H2Title>Required Batches</H2Title>
+              <SectionHeading level={2} size={3}>
+                Required Batches
+              </SectionHeading>
               <RequiredBatchesForm
                 key={`required-batches-${jurisdictionId}`}
                 jurisdictionId={jurisdictionId}
                 batches={batches.data.batches}
               />
-              <H2Title>Combined Batches</H2Title>
+              <SectionHeading level={2} size={3}>
+                Combined Batches
+              </SectionHeading>
               <CombinedBatchesForm
                 key={`combined-batches-${jurisdictionId}`}
                 jurisdictionId={jurisdictionId}
@@ -400,7 +408,9 @@ const Jurisdiction = ({
           )}
         </Column>
         <Column>
-          <H2Title>Jurisdiction Admins</H2Title>
+          <SectionHeading level={2} size={3}>
+            Jurisdiction Admins
+          </SectionHeading>
           <Table striped>
             <tbody>
               {jurisdictionAdmins.map(jurisdictionAdmin => (

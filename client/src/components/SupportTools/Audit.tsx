@@ -7,7 +7,7 @@ import RoundsTable from './RoundsTable'
 import { List, LinkItem } from './List'
 import Breadcrumbs from './Breadcrumbs'
 import { Column, Row } from './shared'
-import H2Title from '../Atoms/H2Title'
+import SectionHeading from '../Atoms/SectionHeading'
 
 const Container = styled.div`
   display: flex;
@@ -80,7 +80,9 @@ const Audit = ({
       </Row>
       <Row>
         <Column>
-          <H2Title>Jurisdictions</H2Title>
+          <SectionHeading level={2} size={3}>
+            Jurisdictions
+          </SectionHeading>
           <List>
             {jurisdictions.map(jurisdiction => (
               <LinkItem
@@ -100,7 +102,9 @@ const Audit = ({
           </List>
         </Column>
         <Column>
-          <H2Title>Rounds</H2Title>
+          <SectionHeading level={2} size={3}>
+            Rounds
+          </SectionHeading>
           <div
             style={{
               alignItems: 'center',

@@ -20,42 +20,42 @@ exports[`Sign Off > handles inputs 1`] = `
       </p>
       <form>
         <div
-          class="sc-bwzfXH eYduEM"
+          class="sc-htpNat kveiWo"
         >
-          <h3
-            class="bp3-heading sc-bdVaJa bKKufZ"
+          <h2
+            class="bp3-heading sc-bwzfXH gGEPoq sc-bdVaJa cqvxsx"
           >
             Audit Board Member: John Doe
-          </h3>
+          </h2>
           <label
-            class="sc-htoDjs flCEIS"
+            class="sc-dnqmqq kSLuZR"
             for="[0]"
           >
             Full Name
           </label>
           <input
-            class="sc-dnqmqq joqNgq"
+            class="sc-iwsKbI hdoOFn"
             id="[0]"
             name="[0]"
             value="John Doe"
           />
         </div>
         <div
-          class="sc-bwzfXH eYduEM"
+          class="sc-htpNat kveiWo"
         >
-          <h3
-            class="bp3-heading sc-bdVaJa bKKufZ"
+          <h2
+            class="bp3-heading sc-bwzfXH gGEPoq sc-bdVaJa cqvxsx"
           >
             Audit Board Member: Jane Doe
-          </h3>
+          </h2>
           <label
-            class="sc-htoDjs flCEIS"
+            class="sc-dnqmqq kSLuZR"
             for="[1]"
           >
             Full Name
           </label>
           <input
-            class="sc-dnqmqq joqNgq"
+            class="sc-iwsKbI hdoOFn"
             id="[1]"
             name="[1]"
             value="Jane Doe"
@@ -125,42 +125,42 @@ exports[`Sign Off > renders correctly 1`] = `
       </p>
       <form>
         <div
-          class="sc-bwzfXH eYduEM"
+          class="sc-htpNat kveiWo"
         >
-          <h3
-            class="bp3-heading sc-bdVaJa bKKufZ"
+          <h2
+            class="bp3-heading sc-bwzfXH gGEPoq sc-bdVaJa cqvxsx"
           >
             Audit Board Member: John Doe
-          </h3>
+          </h2>
           <label
-            class="sc-htoDjs flCEIS"
+            class="sc-dnqmqq kSLuZR"
             for="[0]"
           >
             Full Name
           </label>
           <input
-            class="sc-dnqmqq joqNgq"
+            class="sc-iwsKbI hdoOFn"
             id="[0]"
             name="[0]"
             value=""
           />
         </div>
         <div
-          class="sc-bwzfXH eYduEM"
+          class="sc-htpNat kveiWo"
         >
-          <h3
-            class="bp3-heading sc-bdVaJa bKKufZ"
+          <h2
+            class="bp3-heading sc-bwzfXH gGEPoq sc-bdVaJa cqvxsx"
           >
             Audit Board Member: Jane Doe
-          </h3>
+          </h2>
           <label
-            class="sc-htoDjs flCEIS"
+            class="sc-dnqmqq kSLuZR"
             for="[1]"
           >
             Full Name
           </label>
           <input
-            class="sc-dnqmqq joqNgq"
+            class="sc-iwsKbI hdoOFn"
             id="[1]"
             name="[1]"
             value=""

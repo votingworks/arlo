@@ -44,6 +44,7 @@ const TallyEntryScreen: React.FC<ITallyEntryScreenProps> = ({
       <BatchRoundTallyEntryContainer>
         <BatchRoundTallyEntry
           electionId={electionId}
+          headingLevel={2}
           jurisdictionId={jurisdictionId}
           roundId={roundId}
         />

@@ -34,31 +34,27 @@ describe('Steps', () => {
       </Steps>
     )
 
-    const logInHeader = screen.getByRole('heading', {
-      name: 'Log In',
-      current: undefined,
-    })
-    expect(logInHeader).toHaveStyle({ color: Colors.GRAY3 })
-    const logInCircle = logInHeader.previousElementSibling!
+    const logInLabel = screen.getByText('Log In')
+    expect(logInLabel).toHaveStyle({ color: Colors.GRAY3 })
+    expect(logInLabel.parentElement).not.toHaveAttribute('aria-current')
+    const logInCircle = logInLabel.previousElementSibling!
     expect(logInCircle.querySelector("[data-icon='tick']")).toBeInTheDocument()
     expect(logInCircle).toHaveStyle({ backgroundColor: Colors.BLUE3 })
     expect(logInCircle).toHaveStyle({ opacity: 0.7 })
 
-    const prepareHeader = screen.getByRole('heading', {
-      name: 'Prepare',
-      current: 'step',
-    })
-    expect(prepareHeader).toHaveStyle({ color: Colors.DARK_GRAY1 })
-    const prepareCircle = prepareHeader.previousElementSibling!
+    const prepareLabel = screen.getByText('Prepare')
+    expect(prepareLabel).toHaveStyle({ color: Colors.DARK_GRAY1 })
+    expect(prepareLabel.parentElement).toBe(
+      screen.getByRole('listitem', { current: 'step' })
+    )
+    const prepareCircle = prepareLabel.previousElementSibling!
     expect(prepareCircle).toHaveTextContent('2')
     expect(prepareCircle).toHaveStyle({ backgroundColor: Colors.BLUE3 })
 
-    const auditHeader = screen.getByRole('heading', {
-      name: 'Audit Ballots',
-      current: undefined,
-    })
-    expect(auditHeader).toHaveStyle({ color: Colors.GRAY3 })
-    const auditCircle = auditHeader.previousElementSibling!
+    const auditLabel = screen.getByText('Audit Ballots')
+    expect(auditLabel).toHaveStyle({ color: Colors.GRAY3 })
+    expect(auditLabel.parentElement).not.toHaveAttribute('aria-current')
+    const auditCircle = auditLabel.previousElementSibling!
     expect(auditCircle).toHaveTextContent('3')
     expect(auditCircle).toHaveStyle({ backgroundColor: Colors.GRAY4 })
 

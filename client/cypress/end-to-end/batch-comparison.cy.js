@@ -61,7 +61,7 @@ describe('Batch Comparison', () => {
         })
       }
     )
-    cy.findAllByText('Upload File').spread((firstButton, secondButton) => {
+    cy.findAllByText('Upload File').spread(firstButton => {
       firstButton.click()
     })
     cy.contains('Uploaded')
@@ -93,9 +93,9 @@ describe('Batch Comparison', () => {
     cy.logout(auditAdmin)
     cy.loginJurisdictionAdmin(jurisdictionAdmin)
 
-    cy.findByRole('heading', { name: 'Prepare Batches' })
+    cy.contains('[aria-current="step"]', 'Prepare Batches')
     cy.findByRole('button', { name: /Continue/ }).click()
-    cy.findByRole('heading', { name: 'Set Up Tally Entry Accounts' })
+    cy.contains('[aria-current="step"]', 'Set Up Tally Entry Accounts')
     cy.findByRole('button', { name: 'Set Up Tally Entry Accounts' }).click()
 
     // Start tally entry login
@@ -124,7 +124,7 @@ describe('Batch Comparison', () => {
 
               // Switch back to jurisdiction admin account and confirm the login code
               cy.loginJurisdictionAdmin(jurisdictionAdmin)
-              cy.findByRole('heading', {
+              cy.findByRole('link', {
                 name: 'Set Up Tally Entry Accounts',
               }).click()
               cy.findByRole('button', { name: /Enter Login Code/ }).click()
@@ -165,7 +165,7 @@ describe('Batch Comparison', () => {
     cy.logout()
 
     cy.loginJurisdictionAdmin(jurisdictionAdmin)
-    cy.findByRole('heading', { name: 'Enter Tallies', current: 'step' })
+    cy.contains('[aria-current="step"]', 'Enter Tallies')
     auditBatch('Batch 10', { vader: 3000, palpatine: 0 })
     cy.findByRole('button', { name: /Finalize Tallies/ }).click()
     cy.findByRole('button', { name: /Confirm/ }).click()

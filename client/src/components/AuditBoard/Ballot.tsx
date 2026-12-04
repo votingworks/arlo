@@ -1,9 +1,10 @@
 import React from 'react'
-import { H3, H4, Colors, OL } from '@blueprintjs/core'
+import { Colors, OL } from '@blueprintjs/core'
 import styled from 'styled-components'
 import { Redirect } from 'react-router-dom'
 import { toast } from 'react-toastify'
 import LinkButton from '../Atoms/LinkButton'
+import Heading from '../Atoms/Heading'
 import BallotAudit from './BallotAudit'
 import {
   ballotInterpretationFromFormState,
@@ -20,7 +21,7 @@ import { Inner } from '../Atoms/Wrapper'
 import { useConfirm, Confirm } from '../Atoms/Confirm'
 import { IBallot } from '../JurisdictionAdmin/useBallots'
 
-const TopH3 = styled(H3)`
+const PageTitle = styled(Heading)`
   display: inline-block;
   margin-bottom: 0;
   margin-left: 20px;
@@ -78,6 +79,12 @@ const InstructionsList = styled(OL)`
   }
 `
 
+const ConfirmedSelection = styled.div`
+  margin: 1em 0;
+  font-size: 1.17em;
+  font-weight: bold;
+`
+
 const ConfirmationModalTitle = styled.span`
   display: inline-block;
   margin-top: 10px;
@@ -129,20 +136,22 @@ const InterpretationSummary: React.FC<IInterpretationSummaryProps> = ({
     return (
       <>
         {choiceNames.map(choiceName => (
-          <h3 key={choiceName}>{choiceName}</h3>
+          <ConfirmedSelection key={choiceName}>{choiceName}</ConfirmedSelection>
         ))}
-        {isInvalidWriteInChecked && <h3>Invalid Write-In</h3>}
+        {isInvalidWriteInChecked && (
+          <ConfirmedSelection>Invalid Write-In</ConfirmedSelection>
+        )}
       </>
     )
   }
   if (isBlankVoteChecked) {
-    return <h3>Blank Vote</h3>
+    return <ConfirmedSelection>Blank Vote</ConfirmedSelection>
   }
   if (isContestNotOnBallotChecked) {
-    return <h3>Not on Ballot</h3>
+    return <ConfirmedSelection>Not on Ballot</ConfirmedSelection>
   }
   if (isInvalidWriteInChecked) {
-    return <h3>Invalid Write-In</h3>
+    return <ConfirmedSelection>Invalid Write-In</ConfirmedSelection>
   }
   return null
 }
@@ -227,7 +236,7 @@ const Ballot: React.FC<IProps> = ({
       title: confirmationModalTitle,
       description: (
         <div>
-          <h3>Ballot Not Found</h3>
+          <ConfirmedSelection>Ballot Not Found</ConfirmedSelection>
         </div>
       ),
       onYesClick: async () => {
@@ -249,7 +258,9 @@ const Ballot: React.FC<IProps> = ({
                 <SmallButton to={home} minimal icon="caret-left">
                   All Ballots
                 </SmallButton>
-                <TopH3>Audit Ballot Selections</TopH3>
+                <PageTitle level={1} size={3}>
+                  Audit Ballot Selections
+                </PageTitle>
               </TopRow>
               <FlushDivider />
               <BallotAudit
@@ -263,7 +274,9 @@ const Ballot: React.FC<IProps> = ({
               <Confirm {...confirmProps} />
             </BallotWrapper>
             <InstructionsWrapper>
-              <H4>Instructions</H4>
+              <Heading level={2} size={4}>
+                Instructions
+              </Heading>
               <InstructionsList>
                 <li>
                   Confirm that you are looking at the correct ballot for the

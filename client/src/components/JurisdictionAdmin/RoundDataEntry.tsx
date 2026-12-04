@@ -1,6 +1,6 @@
 import React from 'react'
 import { useParams } from 'react-router-dom'
-import { H5, H3 } from '@blueprintjs/core'
+import { H3 } from '@blueprintjs/core'
 import { Field, Formik, FormikProps } from 'formik'
 import styled from 'styled-components'
 import useContestsJurisdictionAdmin from './useContestsJurisdictionAdmin'
@@ -9,6 +9,7 @@ import FormButton from '../Atoms/Form/FormButton'
 import { IRound } from '../AuditAdmin/useRoundsAuditAdmin'
 import { testNumber } from '../utilities'
 import FormField from '../Atoms/Form/FormField'
+import Heading from '../Atoms/Heading'
 
 const Contest = styled.div`
   padding: 10px 0;
@@ -66,7 +67,7 @@ const RoundDataEntry: React.FC<IProps> = ({ round }) => {
           </p>
           {contests.map(contest => (
             <Contest key={contest.id}>
-              <H5>{contest.name}</H5>
+              <Heading level={4}>{contest.name}</Heading>
               {contest.choices.map(choice => (
                 <BlockLabel
                   key={choice.id}

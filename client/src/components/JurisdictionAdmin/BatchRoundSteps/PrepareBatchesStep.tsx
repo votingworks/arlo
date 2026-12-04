@@ -1,8 +1,9 @@
 import React from 'react'
-import { H5, UL } from '@blueprintjs/core'
+import { UL } from '@blueprintjs/core'
 import { IJurisdiction } from '../../UserContext'
 import { IRound } from '../../AuditAdmin/useRoundsAuditAdmin'
 import { StepPanel, StepPanelColumn, StepActions } from '../../Atoms/Steps'
+import Heading from '../../Atoms/Heading'
 import DownloadBatchTallySheetsButton from './DownloadBatchTallySheetsButton'
 import LinkButton from '../../Atoms/LinkButton'
 import DownloadBatchRetrievalListButton from './DownloadBatchRetrievalListButton'
@@ -22,7 +23,9 @@ const PrepareBatchesStep: React.FC<IPrepareBatchesStepProps> = ({
   <>
     <StepPanel>
       <StepPanelColumn>
-        <H5>Retrieve Batches from Storage</H5>
+        <Heading level={3} size={5}>
+          Retrieve Batches from Storage
+        </Heading>
         <p>
           <DownloadBatchRetrievalListButton
             electionId={jurisdiction.election.id}
@@ -39,7 +42,9 @@ const PrepareBatchesStep: React.FC<IPrepareBatchesStepProps> = ({
         </UL>
       </StepPanelColumn>
       <StepPanelColumn>
-        <H5>Print Batch Tally Sheets</H5>
+        <Heading level={3} size={5}>
+          Print Batch Tally Sheets
+        </Heading>
         <p>
           <DownloadBatchTallySheetsButton
             electionId={jurisdiction.election.id}
@@ -56,7 +61,9 @@ const PrepareBatchesStep: React.FC<IPrepareBatchesStepProps> = ({
         </p>
       </StepPanelColumn>
       <StepPanelColumn>
-        <H5>Print Stack Labels</H5>
+        <Heading level={3} size={5}>
+          Print Stack Labels
+        </Heading>
         <p>
           <DownloadStackLabelsButton
             auditName={jurisdiction.election.auditName}

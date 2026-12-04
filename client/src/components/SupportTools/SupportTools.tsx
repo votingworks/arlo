@@ -19,7 +19,7 @@ import Organization from './Organization'
 import Jurisdiction from './Jurisdiction'
 import { AuditStatusTag, Row } from './shared'
 import { FilterInput } from '../Atoms/Table'
-import H2Title from '../Atoms/H2Title'
+import SectionHeading from '../Atoms/SectionHeading'
 import LinkButton from '../Atoms/LinkButton'
 
 const SupportToolsOuterColumn = styled.div`
@@ -103,7 +103,9 @@ const ActiveAudits = () => {
 
   return (
     <>
-      <H2Title>Active Audits</H2Title>
+      <SectionHeading level={2} size={3}>
+        Active Audits
+      </SectionHeading>
       <List>
         {elections.data.map(election => (
           <LinkItem key={election.id} to={`/support/audits/${election.id}`}>
@@ -180,7 +182,9 @@ const Organizations = ({ archived = false }: { archived?: boolean }) => {
 
   return (
     <>
-      <H2Title>{archived ? 'Archived Organizations' : 'Organizations'}</H2Title>
+      <SectionHeading level={2} size={3}>
+        {archived ? 'Archived Organizations' : 'Organizations'}
+      </SectionHeading>
       <FilterInput
         onChange={setFilterText}
         placeholder="Filter organizations..."
@@ -228,7 +232,9 @@ const Tools = () => {
 
   return (
     <>
-      <H2Title>Tools</H2Title>
+      <SectionHeading level={2} size={3}>
+        Tools
+      </SectionHeading>
       <div
         style={{
           display: 'flex',

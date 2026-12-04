@@ -6,22 +6,22 @@ exports[`Ballot > renders correctly with an audited ballot 1`] = `
 <div>
   <div>
     <section
-      class="sc-kGXeez hKZNEL"
+      class="sc-kpOJdX eaFNMp"
     >
       <div
-        class="sc-ckVGcZ bxAWbg"
+        class="sc-jKJlTe cJqkLF"
       >
         <div
-          class="sc-jKJlTe ebZSAv"
+          class="sc-eNQAEJ kSIpzM"
         >
           <div
-            class="sc-eNQAEJ eawDHL"
+            class="sc-hMqMXs gIhUAw"
           >
             <div
-              class="sc-kkGfuU cJRsCh"
+              class="sc-iAyFgw fyTwpJ"
             >
               <button
-                class="bp3-button bp3-minimal sc-kEYyzF cIpjCt"
+                class="bp3-button bp3-minimal sc-kkGfuU fmEsvd"
                 href="/election/1/audit-board/1"
                 type="button"
               >
@@ -50,57 +50,57 @@ exports[`Ballot > renders correctly with an audited ballot 1`] = `
                   All Ballots
                 </span>
               </button>
-              <h3
-                class="bp3-heading sc-dxgOiQ iNhIYv"
+              <h1
+                class="bp3-heading sc-ckVGcZ bxzPqF sc-bdVaJa dkEkBe"
               >
                 Audit Ballot Selections
-              </h3>
+              </h1>
             </div>
             <div
-              class="bp3-divider sc-bdVaJa gqVLlZ"
+              class="bp3-divider sc-bwzfXH hNVqKI"
             />
             <div
               class="sc-jTzLTM jwrcvs"
             >
               <div>
-                <h5
-                  class="bp3-heading sc-iwsKbI krynZG"
+                <div
+                  class="sc-fjdhpX fIEmPH"
                 >
                   Tabulator
-                </h5>
-                <h4
-                  class="bp3-heading sc-fjdhpX MzakE"
+                </div>
+                <div
+                  class="sc-jzJRlG diQTXH"
                 >
                   11
-                </h4>
+                </div>
               </div>
               <div>
-                <h5
-                  class="bp3-heading sc-iwsKbI krynZG"
+                <div
+                  class="sc-fjdhpX fIEmPH"
                 >
                   Batch
-                </h5>
-                <h4
-                  class="bp3-heading sc-fjdhpX MzakE"
+                </div>
+                <div
+                  class="sc-jzJRlG diQTXH"
                 >
                   0003-04-Precinct 13 (Jonesboro Fire Department)
-                </h4>
+                </div>
               </div>
               <div>
-                <h5
-                  class="bp3-heading sc-iwsKbI krynZG"
+                <div
+                  class="sc-fjdhpX fIEmPH"
                 >
                   Ballot Number
-                </h5>
-                <h4
-                  class="bp3-heading sc-fjdhpX MzakE"
+                </div>
+                <div
+                  class="sc-jzJRlG diQTXH"
                 >
                   313
-                </h4>
+                </div>
               </div>
               <div>
                 <button
-                  class="bp3-button bp3-large bp3-intent-danger sc-jzJRlG cpuuIz"
+                  class="bp3-button bp3-large bp3-intent-danger sc-cSHVUG kOxgLI"
                   type="button"
                 >
                   <span
@@ -112,31 +112,31 @@ exports[`Ballot > renders correctly with an audited ballot 1`] = `
               </div>
             </div>
             <div
-              class="bp3-divider sc-bdVaJa gqVLlZ"
+              class="bp3-divider sc-bwzfXH hNVqKI"
             />
             <div
-              class="sc-bwzfXH dSMaUq"
+              class="sc-htpNat gTCIEH"
             >
               <div
                 class="ballot-main"
               >
-                <h5
-                  class="bp3-heading sc-iwsKbI krynZG"
+                <h2
+                  class="bp3-heading sc-bdVaJa cqvxsx"
                 >
                   Ballot Contests
-                </h5>
+                </h2>
                 <form>
                   <div
-                    class="sc-htpNat kWdSWK"
+                    class="sc-bxivhb dEgGHx"
                   >
                     <div
-                      class="sc-gzVnrw eUAHzK"
+                      class="sc-htoDjs dDobuc"
                     >
                       <div
-                        class="sc-htoDjs ClGoI"
+                        class="sc-dnqmqq hsRmKK"
                       >
                         <h3
-                          class="bp3-heading sc-kAzzGY kxTNdi"
+                          class="bp3-heading sc-chPdSV kRiEZR"
                         >
                           Contest Name
                         </h3>
@@ -175,7 +175,7 @@ exports[`Ballot > renders correctly with an audited ballot 1`] = `
                         </label>
                       </div>
                       <div
-                        class="sc-dnqmqq fUHzAV"
+                        class="sc-iwsKbI fLGHHt"
                       >
                         <label
                           class="bp3-control bp3-checkbox sc-VigVT dTZkaX"
@@ -226,7 +226,7 @@ exports[`Ballot > renders correctly with an audited ballot 1`] = `
                           </span>
                         </label>
                         <textarea
-                          class="bp3-input sc-cSHVUG iENywS"
+                          class="bp3-input sc-kAzzGY hdTIkR"
                           name="comment-Contest Name"
                           placeholder="Add Note"
                         >
@@ -236,10 +236,10 @@ exports[`Ballot > renders correctly with an audited ballot 1`] = `
                     </div>
                   </div>
                   <div
-                    class="sc-ifAKCX jzSIMx"
+                    class="sc-EHOje biMinv"
                   >
                     <button
-                      class="bp3-button bp3-large bp3-intent-success sc-chPdSV hbSLVF sc-gqjmRU eotNvg"
+                      class="bp3-button bp3-large bp3-intent-success sc-kgoBCf fbJnGf sc-gqjmRU eotNvg"
                       type="submit"
                     >
                       <span
@@ -264,15 +264,15 @@ exports[`Ballot > renders correctly with an audited ballot 1`] = `
             </div>
           </div>
           <div
-            class="sc-hMqMXs zBIpE"
+            class="sc-kEYyzF pzMuh"
           >
-            <h4
-              class="bp3-heading"
+            <h2
+              class="bp3-heading sc-bdVaJa cqvxsx"
             >
               Instructions
-            </h4>
+            </h2>
             <ol
-              class="bp3-list sc-iAyFgw jCvUMF"
+              class="bp3-list sc-hSdWYo fIHpHw"
             >
               <li>
                 Confirm that you are looking at the correct ballot for the batch and position. If the ballot was not located, select
@@ -320,22 +320,22 @@ exports[`Ballot > renders correctly with an unaudited ballot 1`] = `
 <div>
   <div>
     <section
-      class="sc-kGXeez hKZNEL"
+      class="sc-kpOJdX eaFNMp"
     >
       <div
-        class="sc-ckVGcZ bxAWbg"
+        class="sc-jKJlTe cJqkLF"
       >
         <div
-          class="sc-jKJlTe ebZSAv"
+          class="sc-eNQAEJ kSIpzM"
         >
           <div
-            class="sc-eNQAEJ eawDHL"
+            class="sc-hMqMXs gIhUAw"
           >
             <div
-              class="sc-kkGfuU cJRsCh"
+              class="sc-iAyFgw fyTwpJ"
             >
               <button
-                class="bp3-button bp3-minimal sc-kEYyzF cIpjCt"
+                class="bp3-button bp3-minimal sc-kkGfuU fmEsvd"
                 href="/election/1/audit-board/1"
                 type="button"
               >
@@ -364,57 +364,57 @@ exports[`Ballot > renders correctly with an unaudited ballot 1`] = `
                   All Ballots
                 </span>
               </button>
-              <h3
-                class="bp3-heading sc-dxgOiQ iNhIYv"
+              <h1
+                class="bp3-heading sc-ckVGcZ bxzPqF sc-bdVaJa dkEkBe"
               >
                 Audit Ballot Selections
-              </h3>
+              </h1>
             </div>
             <div
-              class="bp3-divider sc-bdVaJa gqVLlZ"
+              class="bp3-divider sc-bwzfXH hNVqKI"
             />
             <div
               class="sc-jTzLTM jwrcvs"
             >
               <div>
-                <h5
-                  class="bp3-heading sc-iwsKbI krynZG"
+                <div
+                  class="sc-fjdhpX fIEmPH"
                 >
                   Tabulator
-                </h5>
-                <h4
-                  class="bp3-heading sc-fjdhpX MzakE"
+                </div>
+                <div
+                  class="sc-jzJRlG diQTXH"
                 >
                   11
-                </h4>
+                </div>
               </div>
               <div>
-                <h5
-                  class="bp3-heading sc-iwsKbI krynZG"
+                <div
+                  class="sc-fjdhpX fIEmPH"
                 >
                   Batch
-                </h5>
-                <h4
-                  class="bp3-heading sc-fjdhpX MzakE"
+                </div>
+                <div
+                  class="sc-jzJRlG diQTXH"
                 >
                   0003-04-Precinct 19 (Jonesboro Fire Department)
-                </h4>
+                </div>
               </div>
               <div>
-                <h5
-                  class="bp3-heading sc-iwsKbI krynZG"
+                <div
+                  class="sc-fjdhpX fIEmPH"
                 >
                   Ballot Number
-                </h5>
-                <h4
-                  class="bp3-heading sc-fjdhpX MzakE"
+                </div>
+                <div
+                  class="sc-jzJRlG diQTXH"
                 >
                   2112
-                </h4>
+                </div>
               </div>
               <div>
                 <button
-                  class="bp3-button bp3-large bp3-intent-danger sc-jzJRlG cpuuIz"
+                  class="bp3-button bp3-large bp3-intent-danger sc-cSHVUG kOxgLI"
                   type="button"
                 >
                   <span
@@ -426,31 +426,31 @@ exports[`Ballot > renders correctly with an unaudited ballot 1`] = `
               </div>
             </div>
             <div
-              class="bp3-divider sc-bdVaJa gqVLlZ"
+              class="bp3-divider sc-bwzfXH hNVqKI"
             />
             <div
-              class="sc-bwzfXH dSMaUq"
+              class="sc-htpNat gTCIEH"
             >
               <div
                 class="ballot-main"
               >
-                <h5
-                  class="bp3-heading sc-iwsKbI krynZG"
+                <h2
+                  class="bp3-heading sc-bdVaJa cqvxsx"
                 >
                   Ballot Contests
-                </h5>
+                </h2>
                 <form>
                   <div
-                    class="sc-htpNat kWdSWK"
+                    class="sc-bxivhb dEgGHx"
                   >
                     <div
-                      class="sc-gzVnrw eUAHzK"
+                      class="sc-htoDjs dDobuc"
                     >
                       <div
-                        class="sc-htoDjs ClGoI"
+                        class="sc-dnqmqq hsRmKK"
                       >
                         <h3
-                          class="bp3-heading sc-kAzzGY kxTNdi"
+                          class="bp3-heading sc-chPdSV kRiEZR"
                         >
                           Contest Name
                         </h3>
@@ -488,7 +488,7 @@ exports[`Ballot > renders correctly with an unaudited ballot 1`] = `
                         </label>
                       </div>
                       <div
-                        class="sc-dnqmqq fUHzAV"
+                        class="sc-iwsKbI fLGHHt"
                       >
                         <label
                           class="bp3-control bp3-checkbox sc-VigVT dTZkaX"
@@ -539,7 +539,7 @@ exports[`Ballot > renders correctly with an unaudited ballot 1`] = `
                           </span>
                         </label>
                         <textarea
-                          class="bp3-input sc-cSHVUG iENywS"
+                          class="bp3-input sc-kAzzGY hdTIkR"
                           name="comment-Contest Name"
                           placeholder="Add Note"
                         />
@@ -547,10 +547,10 @@ exports[`Ballot > renders correctly with an unaudited ballot 1`] = `
                     </div>
                   </div>
                   <div
-                    class="sc-ifAKCX jzSIMx"
+                    class="sc-EHOje biMinv"
                   >
                     <button
-                      class="bp3-button bp3-disabled bp3-large bp3-intent-success sc-chPdSV hbSLVF sc-gqjmRU eotNvg"
+                      class="bp3-button bp3-disabled bp3-large bp3-intent-success sc-kgoBCf fbJnGf sc-gqjmRU eotNvg"
                       disabled=""
                       tabindex="-1"
                       type="submit"
@@ -577,15 +577,15 @@ exports[`Ballot > renders correctly with an unaudited ballot 1`] = `
             </div>
           </div>
           <div
-            class="sc-hMqMXs zBIpE"
+            class="sc-kEYyzF pzMuh"
           >
-            <h4
-              class="bp3-heading"
+            <h2
+              class="bp3-heading sc-bdVaJa cqvxsx"
             >
               Instructions
-            </h4>
+            </h2>
             <ol
-              class="bp3-list sc-iAyFgw jCvUMF"
+              class="bp3-list sc-hSdWYo fIHpHw"
             >
               <li>
                 Confirm that you are looking at the correct ballot for the batch and position. If the ballot was not located, select
@@ -633,22 +633,22 @@ exports[`Ballot > selects Blank Vote 1`] = `
 <div>
   <div>
     <section
-      class="sc-kGXeez hKZNEL"
+      class="sc-kpOJdX eaFNMp"
     >
       <div
-        class="sc-ckVGcZ bxAWbg"
+        class="sc-jKJlTe cJqkLF"
       >
         <div
-          class="sc-jKJlTe ebZSAv"
+          class="sc-eNQAEJ kSIpzM"
         >
           <div
-            class="sc-eNQAEJ eawDHL"
+            class="sc-hMqMXs gIhUAw"
           >
             <div
-              class="sc-kkGfuU cJRsCh"
+              class="sc-iAyFgw fyTwpJ"
             >
               <button
-                class="bp3-button bp3-minimal sc-kEYyzF cIpjCt"
+                class="bp3-button bp3-minimal sc-kkGfuU fmEsvd"
                 href="/election/1/audit-board/1"
                 type="button"
               >
@@ -677,57 +677,57 @@ exports[`Ballot > selects Blank Vote 1`] = `
                   All Ballots
                 </span>
               </button>
-              <h3
-                class="bp3-heading sc-dxgOiQ iNhIYv"
+              <h1
+                class="bp3-heading sc-ckVGcZ bxzPqF sc-bdVaJa dkEkBe"
               >
                 Audit Ballot Selections
-              </h3>
+              </h1>
             </div>
             <div
-              class="bp3-divider sc-bdVaJa gqVLlZ"
+              class="bp3-divider sc-bwzfXH hNVqKI"
             />
             <div
               class="sc-jTzLTM jwrcvs"
             >
               <div>
-                <h5
-                  class="bp3-heading sc-iwsKbI krynZG"
+                <div
+                  class="sc-fjdhpX fIEmPH"
                 >
                   Tabulator
-                </h5>
-                <h4
-                  class="bp3-heading sc-fjdhpX MzakE"
+                </div>
+                <div
+                  class="sc-jzJRlG diQTXH"
                 >
                   11
-                </h4>
+                </div>
               </div>
               <div>
-                <h5
-                  class="bp3-heading sc-iwsKbI krynZG"
+                <div
+                  class="sc-fjdhpX fIEmPH"
                 >
                   Batch
-                </h5>
-                <h4
-                  class="bp3-heading sc-fjdhpX MzakE"
+                </div>
+                <div
+                  class="sc-jzJRlG diQTXH"
                 >
                   0003-04-Precinct 19 (Jonesboro Fire Department)
-                </h4>
+                </div>
               </div>
               <div>
-                <h5
-                  class="bp3-heading sc-iwsKbI krynZG"
+                <div
+                  class="sc-fjdhpX fIEmPH"
                 >
                   Ballot Number
-                </h5>
-                <h4
-                  class="bp3-heading sc-fjdhpX MzakE"
+                </div>
+                <div
+                  class="sc-jzJRlG diQTXH"
                 >
                   2112
-                </h4>
+                </div>
               </div>
               <div>
                 <button
-                  class="bp3-button bp3-large bp3-intent-danger sc-jzJRlG cpuuIz"
+                  class="bp3-button bp3-large bp3-intent-danger sc-cSHVUG kOxgLI"
                   type="button"
                 >
                   <span
@@ -739,31 +739,31 @@ exports[`Ballot > selects Blank Vote 1`] = `
               </div>
             </div>
             <div
-              class="bp3-divider sc-bdVaJa gqVLlZ"
+              class="bp3-divider sc-bwzfXH hNVqKI"
             />
             <div
-              class="sc-bwzfXH dSMaUq"
+              class="sc-htpNat gTCIEH"
             >
               <div
                 class="ballot-main"
               >
-                <h5
-                  class="bp3-heading sc-iwsKbI krynZG"
+                <h2
+                  class="bp3-heading sc-bdVaJa cqvxsx"
                 >
                   Ballot Contests
-                </h5>
+                </h2>
                 <form>
                   <div
-                    class="sc-htpNat kWdSWK"
+                    class="sc-bxivhb dEgGHx"
                   >
                     <div
-                      class="sc-gzVnrw eUAHzK"
+                      class="sc-htoDjs dDobuc"
                     >
                       <div
-                        class="sc-htoDjs ClGoI"
+                        class="sc-dnqmqq hsRmKK"
                       >
                         <h3
-                          class="bp3-heading sc-kAzzGY kxTNdi"
+                          class="bp3-heading sc-chPdSV kRiEZR"
                         >
                           Contest Name
                         </h3>
@@ -801,7 +801,7 @@ exports[`Ballot > selects Blank Vote 1`] = `
                         </label>
                       </div>
                       <div
-                        class="sc-dnqmqq fUHzAV"
+                        class="sc-iwsKbI fLGHHt"
                       >
                         <label
                           class="bp3-control bp3-checkbox sc-VigVT dTZkaX"
@@ -852,7 +852,7 @@ exports[`Ballot > selects Blank Vote 1`] = `
                           </span>
                         </label>
                         <textarea
-                          class="bp3-input sc-cSHVUG iENywS"
+                          class="bp3-input sc-kAzzGY hdTIkR"
                           name="comment-Contest Name"
                           placeholder="Add Note"
                         />
@@ -860,10 +860,10 @@ exports[`Ballot > selects Blank Vote 1`] = `
                     </div>
                   </div>
                   <div
-                    class="sc-ifAKCX jzSIMx"
+                    class="sc-EHOje biMinv"
                   >
                     <button
-                      class="bp3-button bp3-large bp3-intent-success sc-chPdSV hbSLVF sc-gqjmRU eotNvg"
+                      class="bp3-button bp3-large bp3-intent-success sc-kgoBCf fbJnGf sc-gqjmRU eotNvg"
                       type="submit"
                     >
                       <span
@@ -888,15 +888,15 @@ exports[`Ballot > selects Blank Vote 1`] = `
             </div>
           </div>
           <div
-            class="sc-hMqMXs zBIpE"
+            class="sc-kEYyzF pzMuh"
           >
-            <h4
-              class="bp3-heading"
+            <h2
+              class="bp3-heading sc-bdVaJa cqvxsx"
             >
               Instructions
-            </h4>
+            </h2>
             <ol
-              class="bp3-list sc-iAyFgw jCvUMF"
+              class="bp3-list sc-hSdWYo fIHpHw"
             >
               <li>
                 Confirm that you are looking at the correct ballot for the batch and position. If the ballot was not located, select
@@ -944,22 +944,22 @@ exports[`Ballot > selects Not on Ballot 1`] = `
 <div>
   <div>
     <section
-      class="sc-kGXeez hKZNEL"
+      class="sc-kpOJdX eaFNMp"
     >
       <div
-        class="sc-ckVGcZ bxAWbg"
+        class="sc-jKJlTe cJqkLF"
       >
         <div
-          class="sc-jKJlTe ebZSAv"
+          class="sc-eNQAEJ kSIpzM"
         >
           <div
-            class="sc-eNQAEJ eawDHL"
+            class="sc-hMqMXs gIhUAw"
           >
             <div
-              class="sc-kkGfuU cJRsCh"
+              class="sc-iAyFgw fyTwpJ"
             >
               <button
-                class="bp3-button bp3-minimal sc-kEYyzF cIpjCt"
+                class="bp3-button bp3-minimal sc-kkGfuU fmEsvd"
                 href="/election/1/audit-board/1"
                 type="button"
               >
@@ -988,57 +988,57 @@ exports[`Ballot > selects Not on Ballot 1`] = `
                   All Ballots
                 </span>
               </button>
-              <h3
-                class="bp3-heading sc-dxgOiQ iNhIYv"
+              <h1
+                class="bp3-heading sc-ckVGcZ bxzPqF sc-bdVaJa dkEkBe"
               >
                 Audit Ballot Selections
-              </h3>
+              </h1>
             </div>
             <div
-              class="bp3-divider sc-bdVaJa gqVLlZ"
+              class="bp3-divider sc-bwzfXH hNVqKI"
             />
             <div
               class="sc-jTzLTM jwrcvs"
             >
               <div>
-                <h5
-                  class="bp3-heading sc-iwsKbI krynZG"
+                <div
+                  class="sc-fjdhpX fIEmPH"
                 >
                   Tabulator
-                </h5>
-                <h4
-                  class="bp3-heading sc-fjdhpX MzakE"
+                </div>
+                <div
+                  class="sc-jzJRlG diQTXH"
                 >
                   11
-                </h4>
+                </div>
               </div>
               <div>
-                <h5
-                  class="bp3-heading sc-iwsKbI krynZG"
+                <div
+                  class="sc-fjdhpX fIEmPH"
                 >
                   Batch
-                </h5>
-                <h4
-                  class="bp3-heading sc-fjdhpX MzakE"
+                </div>
+                <div
+                  class="sc-jzJRlG diQTXH"
                 >
                   0003-04-Precinct 19 (Jonesboro Fire Department)
-                </h4>
+                </div>
               </div>
               <div>
-                <h5
-                  class="bp3-heading sc-iwsKbI krynZG"
+                <div
+                  class="sc-fjdhpX fIEmPH"
                 >
                   Ballot Number
-                </h5>
-                <h4
-                  class="bp3-heading sc-fjdhpX MzakE"
+                </div>
+                <div
+                  class="sc-jzJRlG diQTXH"
                 >
                   2112
-                </h4>
+                </div>
               </div>
               <div>
                 <button
-                  class="bp3-button bp3-large bp3-intent-danger sc-jzJRlG cpuuIz"
+                  class="bp3-button bp3-large bp3-intent-danger sc-cSHVUG kOxgLI"
                   type="button"
                 >
                   <span
@@ -1050,31 +1050,31 @@ exports[`Ballot > selects Not on Ballot 1`] = `
               </div>
             </div>
             <div
-              class="bp3-divider sc-bdVaJa gqVLlZ"
+              class="bp3-divider sc-bwzfXH hNVqKI"
             />
             <div
-              class="sc-bwzfXH dSMaUq"
+              class="sc-htpNat gTCIEH"
             >
               <div
                 class="ballot-main"
               >
-                <h5
-                  class="bp3-heading sc-iwsKbI krynZG"
+                <h2
+                  class="bp3-heading sc-bdVaJa cqvxsx"
                 >
                   Ballot Contests
-                </h5>
+                </h2>
                 <form>
                   <div
-                    class="sc-htpNat kWdSWK"
+                    class="sc-bxivhb dEgGHx"
                   >
                     <div
-                      class="sc-gzVnrw eUAHzK"
+                      class="sc-htoDjs dDobuc"
                     >
                       <div
-                        class="sc-htoDjs ClGoI"
+                        class="sc-dnqmqq hsRmKK"
                       >
                         <h3
-                          class="bp3-heading sc-kAzzGY kxTNdi"
+                          class="bp3-heading sc-chPdSV kRiEZR"
                         >
                           Contest Name
                         </h3>
@@ -1112,7 +1112,7 @@ exports[`Ballot > selects Not on Ballot 1`] = `
                         </label>
                       </div>
                       <div
-                        class="sc-dnqmqq fUHzAV"
+                        class="sc-iwsKbI fLGHHt"
                       >
                         <label
                           class="bp3-control bp3-checkbox sc-VigVT dTZkaX"
@@ -1163,7 +1163,7 @@ exports[`Ballot > selects Not on Ballot 1`] = `
                           </span>
                         </label>
                         <textarea
-                          class="bp3-input sc-cSHVUG iENywS"
+                          class="bp3-input sc-kAzzGY hdTIkR"
                           name="comment-Contest Name"
                           placeholder="Add Note"
                         />
@@ -1171,10 +1171,10 @@ exports[`Ballot > selects Not on Ballot 1`] = `
                     </div>
                   </div>
                   <div
-                    class="sc-ifAKCX jzSIMx"
+                    class="sc-EHOje biMinv"
                   >
                     <button
-                      class="bp3-button bp3-large bp3-intent-success sc-chPdSV hbSLVF sc-gqjmRU eotNvg"
+                      class="bp3-button bp3-large bp3-intent-success sc-kgoBCf fbJnGf sc-gqjmRU eotNvg"
                       type="submit"
                     >
                       <span
@@ -1199,15 +1199,15 @@ exports[`Ballot > selects Not on Ballot 1`] = `
             </div>
           </div>
           <div
-            class="sc-hMqMXs zBIpE"
+            class="sc-kEYyzF pzMuh"
           >
-            <h4
-              class="bp3-heading"
+            <h2
+              class="bp3-heading sc-bdVaJa cqvxsx"
             >
               Instructions
-            </h4>
+            </h2>
             <ol
-              class="bp3-list sc-iAyFgw jCvUMF"
+              class="bp3-list sc-hSdWYo fIHpHw"
             >
               <li>
                 Confirm that you are looking at the correct ballot for the batch and position. If the ballot was not located, select
@@ -1255,22 +1255,22 @@ exports[`Ballot > switches audit and review views 1`] = `
 <div>
   <div>
     <section
-      class="sc-kGXeez hKZNEL"
+      class="sc-kpOJdX eaFNMp"
     >
       <div
-        class="sc-ckVGcZ bxAWbg"
+        class="sc-jKJlTe cJqkLF"
       >
         <div
-          class="sc-jKJlTe ebZSAv"
+          class="sc-eNQAEJ kSIpzM"
         >
           <div
-            class="sc-eNQAEJ eawDHL"
+            class="sc-hMqMXs gIhUAw"
           >
             <div
-              class="sc-kkGfuU cJRsCh"
+              class="sc-iAyFgw fyTwpJ"
             >
               <button
-                class="bp3-button bp3-minimal sc-kEYyzF cIpjCt"
+                class="bp3-button bp3-minimal sc-kkGfuU fmEsvd"
                 href="/election/1/audit-board/1"
                 type="button"
               >
@@ -1299,57 +1299,57 @@ exports[`Ballot > switches audit and review views 1`] = `
                   All Ballots
                 </span>
               </button>
-              <h3
-                class="bp3-heading sc-dxgOiQ iNhIYv"
+              <h1
+                class="bp3-heading sc-ckVGcZ bxzPqF sc-bdVaJa dkEkBe"
               >
                 Audit Ballot Selections
-              </h3>
+              </h1>
             </div>
             <div
-              class="bp3-divider sc-bdVaJa gqVLlZ"
+              class="bp3-divider sc-bwzfXH hNVqKI"
             />
             <div
               class="sc-jTzLTM jwrcvs"
             >
               <div>
-                <h5
-                  class="bp3-heading sc-iwsKbI krynZG"
+                <div
+                  class="sc-fjdhpX fIEmPH"
                 >
                   Tabulator
-                </h5>
-                <h4
-                  class="bp3-heading sc-fjdhpX MzakE"
+                </div>
+                <div
+                  class="sc-jzJRlG diQTXH"
                 >
                   11
-                </h4>
+                </div>
               </div>
               <div>
-                <h5
-                  class="bp3-heading sc-iwsKbI krynZG"
+                <div
+                  class="sc-fjdhpX fIEmPH"
                 >
                   Batch
-                </h5>
-                <h4
-                  class="bp3-heading sc-fjdhpX MzakE"
+                </div>
+                <div
+                  class="sc-jzJRlG diQTXH"
                 >
                   0003-04-Precinct 19 (Jonesboro Fire Department)
-                </h4>
+                </div>
               </div>
               <div>
-                <h5
-                  class="bp3-heading sc-iwsKbI krynZG"
+                <div
+                  class="sc-fjdhpX fIEmPH"
                 >
                   Ballot Number
-                </h5>
-                <h4
-                  class="bp3-heading sc-fjdhpX MzakE"
+                </div>
+                <div
+                  class="sc-jzJRlG diQTXH"
                 >
                   2112
-                </h4>
+                </div>
               </div>
               <div>
                 <button
-                  class="bp3-button bp3-large bp3-intent-danger sc-jzJRlG cpuuIz"
+                  class="bp3-button bp3-large bp3-intent-danger sc-cSHVUG kOxgLI"
                   type="button"
                 >
                   <span
@@ -1361,31 +1361,31 @@ exports[`Ballot > switches audit and review views 1`] = `
               </div>
             </div>
             <div
-              class="bp3-divider sc-bdVaJa gqVLlZ"
+              class="bp3-divider sc-bwzfXH hNVqKI"
             />
             <div
-              class="sc-bwzfXH dSMaUq"
+              class="sc-htpNat gTCIEH"
             >
               <div
                 class="ballot-main"
               >
-                <h5
-                  class="bp3-heading sc-iwsKbI krynZG"
+                <h2
+                  class="bp3-heading sc-bdVaJa cqvxsx"
                 >
                   Ballot Contests
-                </h5>
+                </h2>
                 <form>
                   <div
-                    class="sc-htpNat kWdSWK"
+                    class="sc-bxivhb dEgGHx"
                   >
                     <div
-                      class="sc-gzVnrw eUAHzK"
+                      class="sc-htoDjs dDobuc"
                     >
                       <div
-                        class="sc-htoDjs ClGoI"
+                        class="sc-dnqmqq hsRmKK"
                       >
                         <h3
-                          class="bp3-heading sc-kAzzGY kxTNdi"
+                          class="bp3-heading sc-chPdSV kRiEZR"
                         >
                           Contest Name
                         </h3>
@@ -1423,7 +1423,7 @@ exports[`Ballot > switches audit and review views 1`] = `
                         </label>
                       </div>
                       <div
-                        class="sc-dnqmqq fUHzAV"
+                        class="sc-iwsKbI fLGHHt"
                       >
                         <label
                           class="bp3-control bp3-checkbox sc-VigVT dTZkaX"
@@ -1474,7 +1474,7 @@ exports[`Ballot > switches audit and review views 1`] = `
                           </span>
                         </label>
                         <textarea
-                          class="bp3-input sc-cSHVUG iENywS"
+                          class="bp3-input sc-kAzzGY hdTIkR"
                           name="comment-Contest Name"
                           placeholder="Add Note"
                         />
@@ -1482,10 +1482,10 @@ exports[`Ballot > switches audit and review views 1`] = `
                     </div>
                   </div>
                   <div
-                    class="sc-ifAKCX jzSIMx"
+                    class="sc-EHOje biMinv"
                   >
                     <button
-                      class="bp3-button bp3-large bp3-intent-success sc-chPdSV hbSLVF sc-gqjmRU eotNvg"
+                      class="bp3-button bp3-large bp3-intent-success sc-kgoBCf fbJnGf sc-gqjmRU eotNvg"
                       type="submit"
                     >
                       <span
@@ -1510,15 +1510,15 @@ exports[`Ballot > switches audit and review views 1`] = `
             </div>
           </div>
           <div
-            class="sc-hMqMXs zBIpE"
+            class="sc-kEYyzF pzMuh"
           >
-            <h4
-              class="bp3-heading"
+            <h2
+              class="bp3-heading sc-bdVaJa cqvxsx"
             >
               Instructions
-            </h4>
+            </h2>
             <ol
-              class="bp3-list sc-iAyFgw jCvUMF"
+              class="bp3-list sc-hSdWYo fIHpHw"
             >
               <li>
                 Confirm that you are looking at the correct ballot for the batch and position. If the ballot was not located, select
