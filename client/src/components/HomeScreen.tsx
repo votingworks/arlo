@@ -99,7 +99,7 @@ const HomeScreen: React.FC = () => {
 
 export default HomeScreen
 
-const LoginWrapper = styled.div`
+const LoginWrapper = styled.main.attrs({ id: 'main', tabIndex: -1 })`
   position: absolute;
   top: 50%;
   left: 50%;
