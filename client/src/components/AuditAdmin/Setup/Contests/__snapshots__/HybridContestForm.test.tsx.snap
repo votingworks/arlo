@@ -8,29 +8,29 @@ exports[`Audit Setup > Contests (Hybrid) > Audit Setup > Contests 1`] = `
   >
     <section
       aria-label="Target Contests"
-      class="sc-bRBYWo gEFjPK"
+      class="sc-hzDkRC jOtlEn"
     >
       <h2
-        class="bp3-heading sc-dnqmqq LzhaH sc-htoDjs dNqvNx"
+        class="bp3-heading sc-iwsKbI bInQbl sc-dnqmqq bCbRCZ"
       >
         Target Contests
       </h2>
       <div
-        class="bp3-card bp3-elevation-0 sc-RefOD efTeQF"
+        class="bp3-card bp3-elevation-0 sc-iQKALj bLlAUZ"
         style="background: rgb(245, 248, 250);"
       >
         <div
-          class="sc-iwsKbI leDsTn"
+          class="sc-gZMcBi bcnveW"
           style="margin-top: 0px;"
         >
           <h3
-            class="bp3-heading sc-dnqmqq LzhaH sc-htoDjs bkrdXa"
+            class="bp3-heading sc-iwsKbI bInQbl sc-dnqmqq hyuANb"
           >
             Contest  Info
           </h3>
           <div>
             <div
-              class="sc-gZMcBi brMAqC"
+              class="sc-gqjmRU jqRxta"
             >
               Select the name of the contest that will drive the audit.
             </div>
@@ -43,7 +43,7 @@ exports[`Audit Setup > Contests (Hybrid) > Audit Setup > Contests 1`] = `
                Name
               <br />
               <div
-                class="bp3-html-select sc-hrWEMg cERudr"
+                class="bp3-html-select sc-eTuwsz hDyEWw"
               >
                 <select
                   field="[object Object]"
@@ -95,7 +95,7 @@ exports[`Audit Setup > Contests (Hybrid) > Audit Setup > Contests 1`] = `
             </label>
           </div>
           <div
-            class="sc-gZMcBi brMAqC"
+            class="sc-gqjmRU jqRxta"
           >
             Enter the number of winners for the contest.
           </div>
@@ -104,10 +104,10 @@ exports[`Audit Setup > Contests (Hybrid) > Audit Setup > Contests 1`] = `
           >
             Winners
             <div
-              class="sc-jzJRlG laeUHT"
+              class="sc-cSHVUG gyNSie"
             >
               <div
-                class="bp3-input-group sc-cSHVUG gCafTO"
+                class="bp3-input-group sc-kAzzGY fpNxNJ"
               >
                 <input
                   class="bp3-input"
@@ -120,7 +120,7 @@ exports[`Audit Setup > Contests (Hybrid) > Audit Setup > Contests 1`] = `
             </div>
           </label>
           <div
-            class="sc-gZMcBi brMAqC"
+            class="sc-gqjmRU jqRxta"
           >
             Number of selections the voter can make in the contest.
           </div>
@@ -129,10 +129,10 @@ exports[`Audit Setup > Contests (Hybrid) > Audit Setup > Contests 1`] = `
           >
             Votes Allowed
             <div
-              class="sc-jzJRlG laeUHT"
+              class="sc-cSHVUG gyNSie"
             >
               <div
-                class="bp3-input-group sc-cSHVUG gCafTO"
+                class="bp3-input-group sc-kAzzGY fpNxNJ"
               >
                 <input
                   class="bp3-input"
@@ -146,35 +146,35 @@ exports[`Audit Setup > Contests (Hybrid) > Audit Setup > Contests 1`] = `
           </label>
         </div>
         <div
-          class="sc-iwsKbI leDsTn"
+          class="sc-gZMcBi bcnveW"
         >
           <h3
-            class="bp3-heading sc-dnqmqq LzhaH sc-htoDjs bkrdXa"
+            class="bp3-heading sc-iwsKbI bInQbl sc-dnqmqq hyuANb"
           >
             Candidates/Choices & Vote Totals
           </h3>
           <div
-            class="sc-gZMcBi brMAqC"
+            class="sc-gqjmRU jqRxta"
           >
             Enter the name of each candidate choice that appears on the ballot for this contest.
           </div>
           <div
-            class="sc-kfGgVZ bpJdNf"
+            class="sc-esjQYD hmsjPE"
           >
             <div
-              class="sc-esjQYD fijUfG"
+              class="sc-kIPQKe gWllFL"
             >
               <label
-                class="bp3-label sc-eXEjpC hSzFPc"
+                class="bp3-label sc-ibxdXY eBXryE"
                 style="margin-bottom: 0px;"
               >
                 Name of Candidate/Choice 
                 1
                 <div
-                  class="sc-kIPQKe bAaZFY sc-jzJRlG laeUHT"
+                  class="sc-eXEjpC fncdkq sc-cSHVUG gyNSie"
                 >
                   <div
-                    class="bp3-input-group sc-cSHVUG gCafTO"
+                    class="bp3-input-group sc-kAzzGY fpNxNJ"
                   >
                     <input
                       class="bp3-input"
@@ -186,16 +186,16 @@ exports[`Audit Setup > Contests (Hybrid) > Audit Setup > Contests 1`] = `
                 </div>
               </label>
               <label
-                class="bp3-label sc-eXEjpC hSzFPc"
+                class="bp3-label sc-ibxdXY eBXryE"
                 style="margin-bottom: 0px;"
               >
                 Votes for Candidate/Choice 
                 1
                 <div
-                  class="sc-kIPQKe bAaZFY sc-jzJRlG laeUHT"
+                  class="sc-eXEjpC fncdkq sc-cSHVUG gyNSie"
                 >
                   <div
-                    class="bp3-input-group sc-cSHVUG gCafTO"
+                    class="bp3-input-group sc-kAzzGY fpNxNJ"
                   >
                     <input
                       class="bp3-input"
@@ -208,20 +208,20 @@ exports[`Audit Setup > Contests (Hybrid) > Audit Setup > Contests 1`] = `
               </label>
             </div>
             <div
-              class="sc-esjQYD fijUfG"
+              class="sc-kIPQKe gWllFL"
               style="margin-top: 15px;"
             >
               <label
-                class="bp3-label sc-eXEjpC hSzFPc"
+                class="bp3-label sc-ibxdXY eBXryE"
                 style="margin-bottom: 0px;"
               >
                 Name of Candidate/Choice 
                 2
                 <div
-                  class="sc-kIPQKe bAaZFY sc-jzJRlG laeUHT"
+                  class="sc-eXEjpC fncdkq sc-cSHVUG gyNSie"
                 >
                   <div
-                    class="bp3-input-group sc-cSHVUG gCafTO"
+                    class="bp3-input-group sc-kAzzGY fpNxNJ"
                   >
                     <input
                       class="bp3-input"
@@ -233,16 +233,16 @@ exports[`Audit Setup > Contests (Hybrid) > Audit Setup > Contests 1`] = `
                 </div>
               </label>
               <label
-                class="bp3-label sc-eXEjpC hSzFPc"
+                class="bp3-label sc-ibxdXY eBXryE"
                 style="margin-bottom: 0px;"
               >
                 Votes for Candidate/Choice 
                 2
                 <div
-                  class="sc-kIPQKe bAaZFY sc-jzJRlG laeUHT"
+                  class="sc-eXEjpC fncdkq sc-cSHVUG gyNSie"
                 >
                   <div
-                    class="bp3-input-group sc-cSHVUG gCafTO"
+                    class="bp3-input-group sc-kAzzGY fpNxNJ"
                   >
                     <input
                       class="bp3-input"
@@ -255,7 +255,7 @@ exports[`Audit Setup > Contests (Hybrid) > Audit Setup > Contests 1`] = `
               </label>
             </div>
             <p
-              class="sc-ibxdXY dTWLhT"
+              class="sc-RefOD gnDCEU"
             >
               Add a new candidate/choice
             </p>
@@ -297,7 +297,7 @@ exports[`Audit Setup > Contests (Hybrid) > Audit Setup > Contests 1`] = `
       </div>
     </section>
     <div
-      class="sc-kPVwWT fkrwYg"
+      class="sc-kfGgVZ iyhwZE"
       style="margin-top: 15px;"
     >
       <button

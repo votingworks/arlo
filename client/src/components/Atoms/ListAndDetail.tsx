@@ -65,7 +65,7 @@ export const List: React.FC<IListProps> = ({ search, children }) => {
   return (
     <ListContainer>
       {search && (
-        <ListSearch>
+        <ListSearch role="search">
           <InputGroup
             leftIcon="search"
             onChange={(e: React.ChangeEvent<HTMLInputElement>) =>

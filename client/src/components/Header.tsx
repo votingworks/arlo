@@ -48,6 +48,10 @@ const SkipLink: React.FC = () => (
   </VisuallyHiddenFocusableAnchor>
 )
 
+const Banner = styled.header`
+  width: 100%;
+`
+
 const SupportBar = styled(Navbar)`
   background-color: ${Colors.ROSE3};
   height: 35px;
@@ -149,7 +153,7 @@ const Header: React.FC = () => {
     return null
 
   return (
-    <>
+    <Banner>
       {auth && auth.supportUser && (
         <SupportBar>
           <NavbarGroup align={Alignment.LEFT}>
@@ -240,7 +244,7 @@ const Header: React.FC = () => {
           </InnerBar>
         </Nav>
       )}
-    </>
+    </Banner>
   )
 }
 
@@ -254,6 +258,46 @@ export const HeaderAuditBoard: React.FC<IHeaderAuditBoardProps> = ({
   members,
 }: IHeaderAuditBoardProps) => {
   return (
+    <Banner>
+      <Nav wrappingAriaLabel="Main navigation">
+        <InnerBar>
+          <NavbarGroup align={Alignment.LEFT}>
+            <SkipLink />
+            <NavbarHeading>
+              <Link to="/" className="title">
+                <img
+                  src="/votingworks-logo-circle.png"
+                  alt="Arlo, by VotingWorks"
+                />
+                <span>Arlo</span>
+              </Link>
+            </NavbarHeading>
+            <NavbarHeading>
+              {boardName}
+              {members.length > 0 && (
+                <>
+                  :{' '}
+                  <strong>
+                    {members.map(member => member.name).join(', ')}
+                  </strong>
+                </>
+              )}
+            </NavbarHeading>
+          </NavbarGroup>
+          <NavbarGroup align={Alignment.RIGHT}>
+            <a href="/auth/logout">
+              {' '}
+              <span>Log out</span>{' '}
+            </a>
+          </NavbarGroup>
+        </InnerBar>
+      </Nav>
+    </Banner>
+  )
+}
+
+export const HeaderTallyEntry: React.FC = () => (
+  <Banner>
     <Nav wrappingAriaLabel="Main navigation">
       <InnerBar>
         <NavbarGroup align={Alignment.LEFT}>
@@ -267,15 +311,6 @@ export const HeaderAuditBoard: React.FC<IHeaderAuditBoardProps> = ({
               <span>Arlo</span>
             </Link>
           </NavbarHeading>
-          <NavbarHeading>
-            {boardName}
-            {members.length > 0 && (
-              <>
-                :{' '}
-                <strong>{members.map(member => member.name).join(', ')}</strong>
-              </>
-            )}
-          </NavbarHeading>
         </NavbarGroup>
         <NavbarGroup align={Alignment.RIGHT}>
           <a href="/auth/logout">
@@ -285,32 +320,7 @@ export const HeaderAuditBoard: React.FC<IHeaderAuditBoardProps> = ({
         </NavbarGroup>
       </InnerBar>
     </Nav>
-  )
-}
-
-export const HeaderTallyEntry: React.FC = () => (
-  <Nav wrappingAriaLabel="Main navigation">
-    <InnerBar>
-      <NavbarGroup align={Alignment.LEFT}>
-        <SkipLink />
-        <NavbarHeading>
-          <Link to="/" className="title">
-            <img
-              src="/votingworks-logo-circle.png"
-              alt="Arlo, by VotingWorks"
-            />
-            <span>Arlo</span>
-          </Link>
-        </NavbarHeading>
-      </NavbarGroup>
-      <NavbarGroup align={Alignment.RIGHT}>
-        <a href="/auth/logout">
-          {' '}
-          <span>Log out</span>{' '}
-        </a>
-      </NavbarGroup>
-    </InnerBar>
-  </Nav>
+  </Banner>
 )
 
 export default Header
