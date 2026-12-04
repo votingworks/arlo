@@ -291,6 +291,7 @@ export const HeaderTallyEntry: React.FC = () => (
   <Nav wrappingAriaLabel="Main navigation">
     <InnerBar>
       <NavbarGroup align={Alignment.LEFT}>
+        <SkipLink />
         <NavbarHeading>
           <Link to="/" className="title">
             <img
