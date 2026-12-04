@@ -20,11 +20,11 @@ exports[`MemberForm > renders correctly 1`] = `
       <div
         class="sc-htpNat kveiWo"
       >
-        <h3
+        <h2
           class="bp3-heading sc-bwzfXH gGEPoq sc-bdVaJa cqvxsx"
         >
           Audit Board Member
-        </h3>
+        </h2>
         <label
           class="sc-gZMcBi dFfqzz"
           for="[0]name"
@@ -131,11 +131,11 @@ exports[`MemberForm > renders correctly 1`] = `
       <div
         class="sc-htpNat kveiWo"
       >
-        <h3
+        <h2
           class="bp3-heading sc-bwzfXH gGEPoq sc-bdVaJa cqvxsx"
         >
           Audit Board Member
-        </h3>
+        </h2>
         <label
           class="sc-gZMcBi dFfqzz"
           for="[1]name"

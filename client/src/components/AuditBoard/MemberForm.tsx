@@ -54,7 +54,7 @@ const MemberForm: React.FC<IProps> = ({
         }: FormikProps<[IMember, IMember]>) => (
           <form>
             {[0, 1].map(i => (
-              <FormSection label="Audit Board Member" key={i}>
+              <FormSection label="Audit Board Member" headingLevel={2} key={i}>
                 <LabelText htmlFor={`[${i}]name`}>Full Name</LabelText>
                 <NameField name={`[${i}]name`} id={`[${i}]name`} />
                 <LabelText htmlFor={`[${i}]affiliation`}>

@@ -1,6 +1,7 @@
 import React, { ReactNode } from 'react'
 import styled from 'styled-components'
 import SectionHeading from '../SectionHeading'
+import { HeadingLevel } from '../Heading'
 
 export const Section = styled.div`
   margin: 20px 0 30px 0;
@@ -16,6 +17,7 @@ export const FormSectionDescription = styled.div`
 
 interface IProps {
   label?: string
+  headingLevel?: HeadingLevel
   description?: string
   children: ReactNode
   style?: React.CSSProperties
@@ -23,6 +25,7 @@ interface IProps {
 
 const FormSection: React.FC<IProps> = ({
   label,
+  headingLevel = 3,
   description,
   children,
   style,
@@ -30,7 +33,7 @@ const FormSection: React.FC<IProps> = ({
   return (
     <Section style={style}>
       {label ? (
-        <SectionHeading level={3} size={4}>
+        <SectionHeading level={headingLevel} size={4}>
           {label}
         </SectionHeading>
       ) : undefined}
