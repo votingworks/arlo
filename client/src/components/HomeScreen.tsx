@@ -57,7 +57,7 @@ const HomeScreen: React.FC = () => {
     case 'audit_admin':
       return (
         <Wrapper>
-          <Inner>
+          <Inner flexDirection="column">
             <AuditAdminHomeScreen user={user} />
           </Inner>
         </Wrapper>
@@ -99,7 +99,7 @@ const HomeScreen: React.FC = () => {
 
 export default HomeScreen
 
-const LoginWrapper = styled.div`
+const LoginWrapper = styled.main.attrs({ id: 'main', tabIndex: -1 })`
   position: absolute;
   top: 50%;
   left: 50%;
@@ -333,17 +333,17 @@ const AuditAdminHomeScreen = ({ user }: { user: IAuditAdmin }) => {
 
   if (organizations.data.length === 0)
     return (
-      <Wrapper>
+      <>
         <H1>All Audits</H1>
         <p style={{ marginTop: '30px' }}>
           You do not have access to any organizations. Contact your Arlo
           administrator for access.
         </p>
-      </Wrapper>
+      </>
     )
 
   return (
-    <Wrapper>
+    <>
       <H1>All Audits</H1>
       <FlexContainer style={{ width: '100%' }}>
         <ResponsiveColumn style={{ padding: '30px 30px 30px 0' }}>
@@ -385,7 +385,7 @@ const AuditAdminHomeScreen = ({ user }: { user: IAuditAdmin }) => {
           <CreateAudit organizations={organizations.data} />
         </ResponsiveColumn>
       </FlexContainer>
-    </Wrapper>
+    </>
   )
 }
 

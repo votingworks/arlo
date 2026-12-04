@@ -42,6 +42,12 @@ const VisuallyHiddenFocusableAnchor = styled.a`
   }
 `
 
+const SkipLink: React.FC = () => (
+  <VisuallyHiddenFocusableAnchor tabIndex={0} href="#main">
+    Skip to main content
+  </VisuallyHiddenFocusableAnchor>
+)
+
 const SupportBar = styled(Navbar)`
   background-color: ${Colors.ROSE3};
   height: 35px;
@@ -147,9 +153,7 @@ const Header: React.FC = () => {
       {auth && auth.supportUser && (
         <SupportBar>
           <NavbarGroup align={Alignment.LEFT}>
-            <VisuallyHiddenFocusableAnchor tabIndex={0} href="#main">
-              Skip to main content
-            </VisuallyHiddenFocusableAnchor>
+            <SkipLink />
             <a href="/support">
               <Icon icon="eye-open" />
               <span style={{ fontWeight: 600 }}>Arlo Support Tools</span>
@@ -166,9 +170,7 @@ const Header: React.FC = () => {
         <Nav wrappingAriaLabel="Main navigation">
           <InnerBar>
             <NavbarGroup align={Alignment.LEFT}>
-              <VisuallyHiddenFocusableAnchor tabIndex={0} href="#main">
-                Skip to main content
-              </VisuallyHiddenFocusableAnchor>
+              <SkipLink />
               <NavbarHeading>
                 <Link to="/" className="title">
                   <img
@@ -255,6 +257,7 @@ export const HeaderAuditBoard: React.FC<IHeaderAuditBoardProps> = ({
     <Nav wrappingAriaLabel="Main navigation">
       <InnerBar>
         <NavbarGroup align={Alignment.LEFT}>
+          <SkipLink />
           <NavbarHeading>
             <Link to="/" className="title">
               <img
@@ -289,6 +292,7 @@ export const HeaderTallyEntry: React.FC = () => (
   <Nav wrappingAriaLabel="Main navigation">
     <InnerBar>
       <NavbarGroup align={Alignment.LEFT}>
+        <SkipLink />
         <NavbarHeading>
           <Link to="/" className="title">
             <img

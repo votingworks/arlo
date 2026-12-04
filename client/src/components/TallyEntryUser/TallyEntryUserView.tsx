@@ -6,7 +6,7 @@ import TallyEntryLoginScreen from './TallyEntryLoginScreen'
 import TallyEntryScreen from './TallyEntryScreen'
 import { IUser } from '../UserContext'
 import { HeaderTallyEntry } from '../Header'
-import { Inner } from '../Atoms/Wrapper'
+import { Wrapper, Inner } from '../Atoms/Wrapper'
 import { Column } from '../Atoms/Layout'
 
 const TallyEntryNotLoggedInScreen: React.FC = () => {
@@ -28,7 +28,7 @@ const TallyEntryNotLoggedInScreen: React.FC = () => {
   })()
 
   return (
-    <>
+    <Wrapper>
       <Inner flexDirection="column">
         <Column alignItems="center" gap="30px" style={{ marginTop: '100px' }}>
           <Icon icon="warning-sign" intent="warning" iconSize={100} />
@@ -38,7 +38,7 @@ const TallyEntryNotLoggedInScreen: React.FC = () => {
           </Column>
         </Column>
       </Inner>
-    </>
+    </Wrapper>
   )
 }
 
@@ -66,15 +66,17 @@ const TallyEntryUserView: React.FC = () => {
   return (
     <>
       <HeaderTallyEntry />
-      {user.loginConfirmedAt === null ? (
-        <TallyEntryLoginScreen user={user} />
-      ) : (
-        <TallyEntryScreen
-          electionId={user.electionId}
-          jurisdictionId={user.jurisdictionId}
-          roundId={user.roundId}
-        />
-      )}
+      <Wrapper>
+        {user.loginConfirmedAt === null ? (
+          <TallyEntryLoginScreen user={user} />
+        ) : (
+          <TallyEntryScreen
+            electionId={user.electionId}
+            jurisdictionId={user.jurisdictionId}
+            roundId={user.roundId}
+          />
+        )}
+      </Wrapper>
     </>
   )
 }
