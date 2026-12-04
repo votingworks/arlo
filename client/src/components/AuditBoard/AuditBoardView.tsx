@@ -162,19 +162,21 @@ const AuditBoardView: React.FC = () => {
 
   if (auditBoard && auditBoard.members.length === 0) {
     return (
-      <Wrapper>
+      <>
         <HeaderAuditBoard
           members={auditBoard.members}
           boardName={auditBoard.name}
         />
-        <PaddedInner>
-          <MemberForm
-            submitMembers={submitMembers}
-            boardName={auditBoard.name}
-            jurisdictionName={auditBoard.jurisdictionName}
-          />
-        </PaddedInner>
-      </Wrapper>
+        <Wrapper>
+          <PaddedInner>
+            <MemberForm
+              submitMembers={submitMembers}
+              boardName={auditBoard.name}
+              jurisdictionName={auditBoard.jurisdictionName}
+            />
+          </PaddedInner>
+        </Wrapper>
+      </>
     )
   }
 
@@ -257,67 +259,71 @@ const AuditBoardView: React.FC = () => {
 
   if (auditBoard.signedOffAt) {
     return (
-      <Wrapper>
+      <>
         <HeaderAuditBoard
           members={auditBoard.members}
           boardName={auditBoard.name}
         />
-        <PaddedInner>
-          <div>
-            <H1>{auditBoard.name}: Auditing Complete</H1>
-            <p>Your work here is done!</p>
-          </div>
-        </PaddedInner>
-      </Wrapper>
+        <Wrapper>
+          <PaddedInner>
+            <div>
+              <H1>{auditBoard.name}: Auditing Complete</H1>
+              <p>Your work here is done!</p>
+            </div>
+          </PaddedInner>
+        </Wrapper>
+      </>
     )
   }
 
   return (
-    <Wrapper>
+    <>
       <HeaderAuditBoard
         members={auditBoard.members}
         boardName={auditBoard.name}
       />
-      <Switch>
-        <Route
-          exact
-          path="/election/:electionId/audit-board/:auditBoardId"
-          render={({ match: { url: routeURL } }) => (
-            <BoardTable
-              boardName={auditBoard.name}
-              ballots={ballots}
-              url={routeURL}
-            />
-          )}
-        />
-        <Route
-          path={`${url}/batch/:batchId/ballot/:ballotPosition`}
-          render={({
-            match: {
-              params: { batchId, ballotPosition },
-            },
-          }) => (
-            <Ballot
-              home={url}
-              previousBallot={previousBallot(batchId, Number(ballotPosition))}
-              nextBallot={nextBallot(batchId, Number(ballotPosition))}
-              submitBallot={submitBallot}
-              contests={contests}
-              batchId={batchId}
-              ballotPosition={Number(ballotPosition)}
-              ballots={ballots}
-              boardName={auditBoard.name}
-            />
-          )}
-        />
-        <Route
-          path={`${url}/signoff`}
-          render={() => (
-            <SignOff auditBoard={auditBoard} submitSignoff={submitSignoff} />
-          )}
-        />
-      </Switch>
-    </Wrapper>
+      <Wrapper>
+        <Switch>
+          <Route
+            exact
+            path="/election/:electionId/audit-board/:auditBoardId"
+            render={({ match: { url: routeURL } }) => (
+              <BoardTable
+                boardName={auditBoard.name}
+                ballots={ballots}
+                url={routeURL}
+              />
+            )}
+          />
+          <Route
+            path={`${url}/batch/:batchId/ballot/:ballotPosition`}
+            render={({
+              match: {
+                params: { batchId, ballotPosition },
+              },
+            }) => (
+              <Ballot
+                home={url}
+                previousBallot={previousBallot(batchId, Number(ballotPosition))}
+                nextBallot={nextBallot(batchId, Number(ballotPosition))}
+                submitBallot={submitBallot}
+                contests={contests}
+                batchId={batchId}
+                ballotPosition={Number(ballotPosition)}
+                ballots={ballots}
+                boardName={auditBoard.name}
+              />
+            )}
+          />
+          <Route
+            path={`${url}/signoff`}
+            render={() => (
+              <SignOff auditBoard={auditBoard} submitSignoff={submitSignoff} />
+            )}
+          />
+        </Switch>
+      </Wrapper>
+    </>
   )
 }
 

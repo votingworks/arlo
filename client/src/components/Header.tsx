@@ -257,6 +257,7 @@ export const HeaderAuditBoard: React.FC<IHeaderAuditBoardProps> = ({
     <Nav wrappingAriaLabel="Main navigation">
       <InnerBar>
         <NavbarGroup align={Alignment.LEFT}>
+          <SkipLink />
           <NavbarHeading>
             <Link to="/" className="title">
               <img
