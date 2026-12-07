@@ -125,6 +125,7 @@ export const ListItem: React.FC<IListItemProps> = ({
     <ListItemContainer selected={selected}>
       <Button
         alignText="left"
+        aria-current={selected ? 'true' : undefined}
         intent={selected ? 'primary' : undefined}
         minimal
         onClick={onClick}

@@ -130,6 +130,26 @@ describe('Batch comparison data entry', () => {
     })
   })
 
+  it('marks the selected batch as current in the list', async () => {
+    const expectedCalls = [
+      apiCalls.getBatches(batchesMocks.emptyInitial),
+      apiCalls.getJAContests({ contests: contestMocks.one }),
+    ]
+    await withMockFetch(expectedCalls, async () => {
+      renderComponent()
+      await screen.findByRole('tab', { name: 'Vote Totals' })
+      const batchOne = screen.getByRole('button', { name: 'Batch One' })
+      const batchTwo = screen.getByRole('button', { name: 'Batch Two' })
+      expect(batchOne).toHaveAttribute('aria-current', 'true')
+      expect(batchTwo).not.toHaveAttribute('aria-current')
+
+      userEvent.click(batchTwo)
+      await screen.findByRole('heading', { name: 'Batch Two' })
+      expect(batchOne).not.toHaveAttribute('aria-current')
+      expect(batchTwo).toHaveAttribute('aria-current', 'true')
+    })
+  })
+
   it('edits the results for a batch', async () => {
     const tallySheet1 = {
       name: 'Sheet 1',
