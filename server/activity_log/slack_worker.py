@@ -39,6 +39,8 @@ STATE_CHANNELS = {
     USState.Maryland.value: "#arlo-activity-md",
     USState.Texas.value: "#arlo-activity-tx",
 }
+# Connecticut is only running test audits for now
+STATES_WITHOUT_CRITICAL_ALERTS = {USState.Connecticut.value}
 
 
 def is_critical(activity: activity_log.Activity) -> bool:
@@ -58,7 +60,12 @@ def slack_channels(activity: activity_log.Activity) -> list[str]:
     if config.SLACK_CHANNEL_OVERRIDE:
         return [config.SLACK_CHANNEL_OVERRIDE]
     state_channel = STATE_CHANNELS.get(activity.base.state or "", OTHER_STATES_CHANNEL)
-    critical_channels = [CRITICAL_CHANNEL] if is_critical(activity) else []
+    critical_channels = (
+        [CRITICAL_CHANNEL]
+        if is_critical(activity)
+        and activity.base.state not in STATES_WITHOUT_CRITICAL_ALERTS
+        else []
+    )
     return [ALL_ACTIVITY_CHANNEL, state_channel, *critical_channels]
 
 

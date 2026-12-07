@@ -454,7 +454,6 @@ def test_slack_worker_channels():
 
     # States with their own channel
     for state, state_channel in [
-        ("CT", "#arlo-activity-ct"),
         ("GA", "#arlo-activity-ga"),
         ("MD", "#arlo-activity-md"),
         ("TX", "#arlo-activity-tx"),
@@ -469,6 +468,17 @@ def test_slack_worker_channels():
             state_channel,
             "#arlo-activity-critical",
         ]
+
+    # Connecticut has its own channel but is kept out of the critical channel
+    base.state = "CT"
+    assert slack_worker.slack_channels(create_audit) == [
+        "#arlo-activity",
+        "#arlo-activity-ct",
+    ]
+    assert slack_worker.slack_channels(end_round) == [
+        "#arlo-activity",
+        "#arlo-activity-ct",
+    ]
 
     # Other states, or no state, go to the catchall channel
     for state in ["MI", None]:
