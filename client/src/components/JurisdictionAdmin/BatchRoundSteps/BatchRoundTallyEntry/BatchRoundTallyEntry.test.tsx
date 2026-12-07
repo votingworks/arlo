@@ -109,6 +109,27 @@ describe('Batch comparison data entry', () => {
     })
   })
 
+  it('moves focus to the batch name when a batch is selected, but not while searching', async () => {
+    const expectedCalls = [
+      apiCalls.getBatches(batchesMocks.emptyInitial),
+      apiCalls.getJAContests({ contests: contestMocks.one }),
+    ]
+    await withMockFetch(expectedCalls, async () => {
+      renderComponent()
+      await screen.findByRole('tab', { name: 'Vote Totals' })
+
+      userEvent.click(screen.getByRole('button', { name: 'Batch Two' }))
+      await waitFor(() =>
+        expect(screen.getByRole('heading', { name: 'Batch Two' })).toHaveFocus()
+      )
+
+      const searchInput = screen.getByPlaceholderText('Search batches...')
+      userEvent.type(searchInput, 'Three')
+      await screen.findByRole('heading', { name: 'Batch Three' })
+      expect(searchInput).toHaveFocus()
+    })
+  })
+
   it('edits the results for a batch', async () => {
     const tallySheet1 = {
       name: 'Sheet 1',

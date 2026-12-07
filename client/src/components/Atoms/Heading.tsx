@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { forwardRef } from 'react'
 import classnames from 'classnames'
 import styled from 'styled-components'
 import { Classes } from '@blueprintjs/core'
@@ -31,18 +31,19 @@ interface IHeadingProps extends React.HTMLAttributes<HTMLHeadingElement> {
   size?: HeadingLevel
 }
 
-const Heading: React.FC<IHeadingProps> = ({
-  level,
-  size = level,
-  className,
-  ...props
-}) => (
-  <StyledHeading
-    as={`h${level}` as 'h1'}
-    headingSize={size}
-    className={classnames(Classes.HEADING, className)}
-    {...props}
-  />
-)
+const Heading = forwardRef<HTMLHeadingElement, IHeadingProps>(function Heading(
+  { level, size = level, className, ...props },
+  ref
+) {
+  return (
+    <StyledHeading
+      as={`h${level}` as 'h1'}
+      headingSize={size}
+      className={classnames(Classes.HEADING, className)}
+      ref={ref}
+      {...props}
+    />
+  )
+})
 
 export default Heading
