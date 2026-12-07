@@ -111,7 +111,7 @@ const BatchRoundTallyEntryContent: React.FC<
     if (debouncedSearchQuery && filteredBatches.length > 0 && !isEditing) {
       setSelectedBatchId(filteredBatches[0].id)
     }
-  }, [debouncedSearchQuery, filteredBatches, isEditing, setSelectedBatchId])
+  }, [debouncedSearchQuery])
 
   // Focus the batch name after the batch detail has rendered the newly selected batch
   useEffect(() => {

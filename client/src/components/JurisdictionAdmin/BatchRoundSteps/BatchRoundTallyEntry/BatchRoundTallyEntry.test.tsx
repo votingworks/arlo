@@ -130,6 +130,32 @@ describe('Batch comparison data entry', () => {
     })
   })
 
+  it('keeps a selected search result that is not the first match', async () => {
+    const expectedCalls = [
+      apiCalls.getBatches(batchesMocks.emptyInitial),
+      apiCalls.getJAContests({ contests: contestMocks.one }),
+    ]
+    await withMockFetch(expectedCalls, async () => {
+      renderComponent()
+      await screen.findByRole('tab', { name: 'Vote Totals' })
+
+      userEvent.type(
+        screen.getByPlaceholderText('Search batches...'),
+        'Batch T'
+      )
+      await screen.findByRole('heading', { name: 'Batch Two' })
+      expect(
+        screen.queryByRole('button', { name: 'Batch One' })
+      ).not.toBeInTheDocument()
+
+      userEvent.click(screen.getByRole('button', { name: 'Batch Three' }))
+      const batchThreeName = await screen.findByRole('heading', {
+        name: 'Batch Three',
+      })
+      await waitFor(() => expect(batchThreeName).toHaveFocus())
+    })
+  })
+
   it('marks the selected batch as current in the list', async () => {
     const expectedCalls = [
       apiCalls.getBatches(batchesMocks.emptyInitial),
