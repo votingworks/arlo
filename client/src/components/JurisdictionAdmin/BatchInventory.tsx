@@ -257,8 +257,9 @@ const SelectSystemStep: React.FC<{
     <>
       <StepPanel>
         <Row alignItems="center" gap="10px" justifyContent="center">
-          <span>Select your voting system:</span>
+          <label htmlFor="systemType">Select your voting system:</label>
           <HTMLSelect
+            id="systemType"
             large
             onChange={setSystemType}
             value={systemType || undefined}

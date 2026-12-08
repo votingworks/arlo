@@ -316,6 +316,7 @@ const BallotAuditContest = ({
             small
           />
           <NoteField
+            aria-label={`Note for ${contest.name}`}
             name={`comment-${contest.name}`}
             value={comment || ''}
             placeholder="Add Note"

@@ -368,7 +368,12 @@ const ManageTallyEntryAccounts: React.FC<IManageTallyEntryAccountsProps> = ({
           Share Tally Entry Login Link
         </Heading>
         <div style={{ marginBottom: '10px' }}>
-          <InputGroup readOnly value={loginLinkUrl} fill />
+          <InputGroup
+            aria-label="Tally Entry Login Link"
+            readOnly
+            value={loginLinkUrl}
+            fill
+          />
         </div>
         <ButtonRow>
           <CopyToClipboard

@@ -270,7 +270,9 @@ describe('BatchRoundSteps', () => {
         await screen.findByRole('heading', {
           name: 'Share Tally Entry Login Link',
         })
-        const loginLinkInput = screen.getByRole('textbox')
+        const loginLinkInput = screen.getByRole('textbox', {
+          name: 'Tally Entry Login Link',
+        })
         const expectedLoginLink = `${window.location.origin}/tallyentry/${tallyEntryAccountStatusMocks.noLoginRequests.passphrase}`
         expect(loginLinkInput).toHaveValue(expectedLoginLink)
         expect(loginLinkInput).toHaveAttribute('readonly')

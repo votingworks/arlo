@@ -297,6 +297,7 @@ exports[`AuditBoardView > ballot interaction > renders ballot route 1`] = `
                             </span>
                           </label>
                           <textarea
+                            aria-label="Note for Contest 1"
                             class="bp3-input sc-eMigcr kFVztg"
                             name="comment-Contest 1"
                             placeholder="Add Note"
@@ -403,6 +404,7 @@ exports[`AuditBoardView > ballot interaction > renders ballot route 1`] = `
                             </span>
                           </label>
                           <textarea
+                            aria-label="Note for Contest 2"
                             class="bp3-input sc-eMigcr kFVztg"
                             name="comment-Contest 2"
                             placeholder="Add Note"

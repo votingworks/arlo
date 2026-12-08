@@ -226,6 +226,7 @@ exports[`Ballot > renders correctly with an audited ballot 1`] = `
                           </span>
                         </label>
                         <textarea
+                          aria-label="Note for Contest Name"
                           class="bp3-input sc-kAzzGY hdTIkR"
                           name="comment-Contest Name"
                           placeholder="Add Note"
@@ -539,6 +540,7 @@ exports[`Ballot > renders correctly with an unaudited ballot 1`] = `
                           </span>
                         </label>
                         <textarea
+                          aria-label="Note for Contest Name"
                           class="bp3-input sc-kAzzGY hdTIkR"
                           name="comment-Contest Name"
                           placeholder="Add Note"
@@ -852,6 +854,7 @@ exports[`Ballot > selects Blank Vote 1`] = `
                           </span>
                         </label>
                         <textarea
+                          aria-label="Note for Contest Name"
                           class="bp3-input sc-kAzzGY hdTIkR"
                           name="comment-Contest Name"
                           placeholder="Add Note"
@@ -1163,6 +1166,7 @@ exports[`Ballot > selects Not on Ballot 1`] = `
                           </span>
                         </label>
                         <textarea
+                          aria-label="Note for Contest Name"
                           class="bp3-input sc-kAzzGY hdTIkR"
                           name="comment-Contest Name"
                           placeholder="Add Note"
@@ -1474,6 +1478,7 @@ exports[`Ballot > switches audit and review views 1`] = `
                           </span>
                         </label>
                         <textarea
+                          aria-label="Note for Contest Name"
                           class="bp3-input sc-kAzzGY hdTIkR"
                           name="comment-Contest Name"
                           placeholder="Add Note"

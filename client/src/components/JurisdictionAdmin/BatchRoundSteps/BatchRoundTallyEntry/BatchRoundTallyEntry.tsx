@@ -148,6 +148,7 @@ const BatchRoundTallyEntryContent: React.FC<
     <ListAndDetail>
       <List
         search={{
+          label: 'Search batches',
           onChange: setSearchQuery,
           placeholder: 'Search batches...',
         }}

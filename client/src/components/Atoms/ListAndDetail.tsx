@@ -56,6 +56,7 @@ const ListItems = styled.ul`
 
 interface IListProps {
   search?: {
+    label: string
     onChange: (query: string) => void
     placeholder: string
   }
@@ -67,6 +68,7 @@ export const List: React.FC<IListProps> = ({ search, children }) => {
       {search && (
         <ListSearch role="search">
           <InputGroup
+            aria-label={search.label}
             leftIcon="search"
             onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
               search.onChange(e.target.value)

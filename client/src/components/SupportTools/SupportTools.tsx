@@ -186,6 +186,7 @@ const Organizations = ({ archived = false }: { archived?: boolean }) => {
         {archived ? 'Archived Organizations' : 'Organizations'}
       </SectionHeading>
       <FilterInput
+        label="Filter organizations"
         onChange={setFilterText}
         placeholder="Filter organizations..."
         value={filterText}
@@ -256,6 +257,7 @@ const Tools = () => {
             Create Org
           </Button>
           <input
+            aria-label="Organization name"
             type="text"
             name="name"
             className={Classes.INPUT}

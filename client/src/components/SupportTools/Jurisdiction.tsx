@@ -44,11 +44,13 @@ const BatchForm = styled.form`
 `
 
 const BatchMultiSelect = ({
+  inputId,
   batches,
   selectedBatchIds,
   onChange,
   placeholder = 'Search by batch name...',
 }: {
+  inputId: string
   batches: IBatch[]
   selectedBatchIds: string[]
   onChange: (batchIds: string[]) => void
@@ -97,7 +99,7 @@ const BatchMultiSelect = ({
     resetOnSelect
     fill
     popoverProps={{ minimal: true }}
-    tagInputProps={{ tagProps: { minimal: true } }}
+    tagInputProps={{ inputProps: { id: inputId }, tagProps: { minimal: true } }}
   />
 )
 
@@ -131,6 +133,7 @@ const RequiredBatchesForm = ({
         <div>
           <label htmlFor="requiredBatchIds">Batches to Require:</label>
           <BatchMultiSelect
+            inputId="requiredBatchIds"
             batches={batches}
             selectedBatchIds={requiredBatchIds}
             onChange={setRequiredBatchIds}
@@ -216,6 +219,7 @@ const CombinedBatchesForm = ({
                 onChange: (value: string[]) => void
               }) => (
                 <BatchMultiSelect
+                  inputId="subBatchIds"
                   batches={batches}
                   selectedBatchIds={value}
                   onChange={onChange}

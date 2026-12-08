@@ -159,7 +159,9 @@ describe('Ballot', () => {
       </Router>
     )
 
-    const commentInput = getByRole('textbox')
+    const commentInput = getByRole('textbox', {
+      name: `Note for ${contest.name}`,
+    })
     fireEvent.change(commentInput, { target: { value: 'a test comment' } })
 
     fireEvent.click(getByText('Choice One'), { bubbles: true })

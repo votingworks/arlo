@@ -302,6 +302,7 @@ const JurisdictionReview: React.FC<IJurisdictionReviewProps> = ({
               </div>
             ))}
             <TextArea
+              aria-label="Note"
               fill
               growVertically
               disabled={addNote.isLoading}

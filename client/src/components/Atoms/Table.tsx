@@ -29,12 +29,14 @@ export const StyledTable = styled.table`
 `
 
 interface IFilterInputProps {
+  label: string
   placeholder: string
   value: string
   onChange: (value: string) => void
 }
 
 export const FilterInput: React.FC<IFilterInputProps> = ({
+  label,
   placeholder,
   value,
   onChange,
@@ -42,6 +44,7 @@ export const FilterInput: React.FC<IFilterInputProps> = ({
   <div className="bp3-input-group .modifier">
     <span className="bp3-icon bp3-icon-filter"></span>
     <input
+      aria-label={label}
       type="text"
       className="bp3-input"
       placeholder={placeholder}

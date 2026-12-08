@@ -204,7 +204,9 @@ describe('BatchInventory', () => {
 
       const continueButton = screen.getByRole('button', { name: /Continue/ })
       await waitFor(() => expect(continueButton).toBeEnabled())
-      expect(screen.getByRole('combobox')).toHaveValue(CvrFileType.DOMINION)
+      expect(
+        screen.getByRole('combobox', { name: 'Select your voting system:' })
+      ).toHaveValue(CvrFileType.DOMINION)
     })
   })
 
@@ -220,7 +222,9 @@ describe('BatchInventory', () => {
       await expectToBeOnStep('Select System Type')
 
       expect(screen.getByRole('button', { name: /Continue/ })).toBeDisabled()
-      expect(screen.getByRole('combobox')).toHaveValue('')
+      expect(
+        screen.getByRole('combobox', { name: 'Select your voting system:' })
+      ).toHaveValue('')
     })
   })
 
