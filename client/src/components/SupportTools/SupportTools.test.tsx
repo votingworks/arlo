@@ -460,7 +460,7 @@ describe('Support Tools', () => {
       await screen.findByRole('heading', { name: 'Organizations' })
 
       userEvent.type(
-        screen.getByPlaceholderText('Organization name'),
+        screen.getByLabelText('Organization name'),
         'New Organization'
       )
       userEvent.click(screen.getByRole('button', { name: /Create Org/ }))
@@ -482,7 +482,7 @@ describe('Support Tools', () => {
       await screen.findByRole('heading', { name: 'Organizations' })
 
       userEvent.type(
-        screen.getByPlaceholderText('Organization name'),
+        screen.getByLabelText('Organization name'),
         'New Organization'
       )
       userEvent.click(screen.getByRole('button', { name: /Create Org/ }))
@@ -630,16 +630,14 @@ describe('Support Tools', () => {
 
       // Create a new admin
       userEvent.type(
-        screen.getByPlaceholderText('New admin email'),
+        screen.getByLabelText('New admin email'),
         'audit-admin-3@example.org'
       )
       userEvent.click(
         screen.getByRole('button', { name: /Create Audit Admin/ })
       )
 
-      expect(screen.getByPlaceholderText('New admin email')).toHaveTextContent(
-        ''
-      )
+      expect(screen.getByLabelText('New admin email')).toHaveTextContent('')
       await screen.findByText('audit-admin-3@example.org')
     })
   })
@@ -657,7 +655,7 @@ describe('Support Tools', () => {
 
       // Create a new admin
       userEvent.type(
-        screen.getByPlaceholderText('New admin email'),
+        screen.getByLabelText('New admin email'),
         'audit-admin-3@example.org'
       )
       userEvent.click(
@@ -1584,7 +1582,7 @@ describe('Support Tools', () => {
         screen.getByLabelText('Combined Batch Name:'),
         'Combined Batch 1'
       )
-      userEvent.click(screen.getByPlaceholderText('Search by batch name...'))
+      userEvent.click(screen.getByLabelText('Batches to Combine:'))
 
       // Find the dropdown menu - use the popover content container
       const popover = (await screen.findByText('Batch 3')).closest(

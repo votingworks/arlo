@@ -257,6 +257,7 @@ const Tools = () => {
             Create Org
           </Button>
           <input
+            aria-label="Organization name"
             type="text"
             name="name"
             className={Classes.INPUT}

@@ -277,6 +277,7 @@ const Organization = ({
             onSubmit={handleSubmitCreateAdmin(onSubmitCreateAuditAdmin)}
           >
             <input
+              aria-label="New admin email"
               type="text"
               name="email"
               className={Classes.INPUT}
