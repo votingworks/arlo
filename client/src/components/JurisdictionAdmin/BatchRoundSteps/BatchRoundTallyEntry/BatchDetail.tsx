@@ -163,6 +163,7 @@ function tabsFromSheets(sheets: IBatchResultTallySheetStateEntry[]): ITab[] {
 interface IBatchDetailProps {
   areResultsFinalized: boolean
   batch: IBatch
+  batchNameRef: React.Ref<HTMLHeadingElement>
   contests: IContest[]
   headingLevel: HeadingLevel
   isEditing: boolean
@@ -180,6 +181,7 @@ interface IBatchDetailProps {
 const BatchDetail: React.FC<IBatchDetailProps> = ({
   areResultsFinalized,
   batch,
+  batchNameRef,
   contests,
   headingLevel,
   isEditing,
@@ -325,10 +327,12 @@ const BatchDetail: React.FC<IBatchDetailProps> = ({
       <BatchNameRow>
         <Heading
           level={headingLevel}
+          ref={batchNameRef}
           size={4}
           // Match the height of the batch search bar such that the batch name and search bar are
           // vertically middle aligned
           style={{ lineHeight: '30px' }}
+          tabIndex={-1}
         >
           {batch.name}
         </Heading>

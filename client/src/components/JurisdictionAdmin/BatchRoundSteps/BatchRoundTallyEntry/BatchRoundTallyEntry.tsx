@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react'
+import React, { useEffect, useRef, useState } from 'react'
 
 import BatchDetail from './BatchDetail'
 import useContestsJurisdictionAdmin from '../../useContestsJurisdictionAdmin'
@@ -97,6 +97,8 @@ const BatchRoundTallyEntryContent: React.FC<
     batches[0].id
   )
   const [isEditing, setIsEditing] = useState(false)
+  const batchNameRef = useRef<HTMLHeadingElement>(null)
+  const [shouldFocusBatchName, setShouldFocusBatchName] = useState(false)
 
   const filteredBatches = batches.filter(batch =>
     batch.name.toLowerCase().includes(debouncedSearchQuery.toLowerCase())
@@ -109,7 +111,16 @@ const BatchRoundTallyEntryContent: React.FC<
     if (debouncedSearchQuery && filteredBatches.length > 0 && !isEditing) {
       setSelectedBatchId(filteredBatches[0].id)
     }
-  }, [debouncedSearchQuery, filteredBatches, isEditing, setSelectedBatchId])
+  }, [debouncedSearchQuery])
+
+  // Focus the batch name after the batch detail has rendered the newly selected batch
+  useEffect(() => {
+    if (shouldFocusBatchName) {
+      assert(batchNameRef.current !== null)
+      batchNameRef.current.focus()
+      setShouldFocusBatchName(false)
+    }
+  }, [shouldFocusBatchName])
 
   const selectBatch = (batchId: string) => {
     if (isEditing) {
@@ -123,12 +134,14 @@ const BatchRoundTallyEntryContent: React.FC<
         onYesClick: () => {
           setSelectedBatchId(batchId)
           setIsEditing(false)
+          setShouldFocusBatchName(true)
         },
         noButtonLabel: 'Cancel',
       })
       return
     }
     setSelectedBatchId(batchId)
+    setShouldFocusBatchName(true)
   }
 
   return (
@@ -157,6 +170,7 @@ const BatchRoundTallyEntryContent: React.FC<
       <BatchDetail
         areResultsFinalized={areResultsFinalized}
         batch={selectedBatch}
+        batchNameRef={batchNameRef}
         contests={contests.filter(contest =>
           selectedBatch.contestIdsToAudit.includes(contest.id)
         )}

@@ -109,6 +109,73 @@ describe('Batch comparison data entry', () => {
     })
   })
 
+  it('moves focus to the batch name when a batch is selected, but not while searching', async () => {
+    const expectedCalls = [
+      apiCalls.getBatches(batchesMocks.emptyInitial),
+      apiCalls.getJAContests({ contests: contestMocks.one }),
+    ]
+    await withMockFetch(expectedCalls, async () => {
+      renderComponent()
+      await screen.findByRole('tab', { name: 'Vote Totals' })
+
+      userEvent.click(screen.getByRole('button', { name: 'Batch Two' }))
+      await waitFor(() =>
+        expect(screen.getByRole('heading', { name: 'Batch Two' })).toHaveFocus()
+      )
+
+      const searchInput = screen.getByPlaceholderText('Search batches...')
+      userEvent.type(searchInput, 'Three')
+      await screen.findByRole('heading', { name: 'Batch Three' })
+      expect(searchInput).toHaveFocus()
+    })
+  })
+
+  it('keeps a selected search result that is not the first match', async () => {
+    const expectedCalls = [
+      apiCalls.getBatches(batchesMocks.emptyInitial),
+      apiCalls.getJAContests({ contests: contestMocks.one }),
+    ]
+    await withMockFetch(expectedCalls, async () => {
+      renderComponent()
+      await screen.findByRole('tab', { name: 'Vote Totals' })
+
+      userEvent.type(
+        screen.getByPlaceholderText('Search batches...'),
+        'Batch T'
+      )
+      await screen.findByRole('heading', { name: 'Batch Two' })
+      expect(
+        screen.queryByRole('button', { name: 'Batch One' })
+      ).not.toBeInTheDocument()
+
+      userEvent.click(screen.getByRole('button', { name: 'Batch Three' }))
+      const batchThreeName = await screen.findByRole('heading', {
+        name: 'Batch Three',
+      })
+      await waitFor(() => expect(batchThreeName).toHaveFocus())
+    })
+  })
+
+  it('marks the selected batch as current in the list', async () => {
+    const expectedCalls = [
+      apiCalls.getBatches(batchesMocks.emptyInitial),
+      apiCalls.getJAContests({ contests: contestMocks.one }),
+    ]
+    await withMockFetch(expectedCalls, async () => {
+      renderComponent()
+      await screen.findByRole('tab', { name: 'Vote Totals' })
+      const batchOne = screen.getByRole('button', { name: 'Batch One' })
+      const batchTwo = screen.getByRole('button', { name: 'Batch Two' })
+      expect(batchOne).toHaveAttribute('aria-current', 'true')
+      expect(batchTwo).not.toHaveAttribute('aria-current')
+
+      userEvent.click(batchTwo)
+      await screen.findByRole('heading', { name: 'Batch Two' })
+      expect(batchOne).not.toHaveAttribute('aria-current')
+      expect(batchTwo).toHaveAttribute('aria-current', 'true')
+    })
+  })
+
   it('edits the results for a batch', async () => {
     const tallySheet1 = {
       name: 'Sheet 1',
