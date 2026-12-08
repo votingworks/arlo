@@ -108,6 +108,7 @@ const ContestSelect: React.FC<IProps> = ({
               search box at the top.
             </p>
             <FilterInput
+              label="Filter by contest or jurisdiction name"
               placeholder="Filter by contest or jurisdiction name..."
               value={filter}
               onChange={value => setFilter(value)}

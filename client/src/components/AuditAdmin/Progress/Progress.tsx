@@ -382,6 +382,7 @@ const Progress: React.FC<IProgressProps> = ({
       Header: 'Jurisdiction',
       subHeader: (
         <InputGroup
+          aria-label="Filter jurisdictions by name"
           placeholder="Filter by name..."
           value={filter}
           onChange={(event: React.ChangeEvent<HTMLInputElement>) =>

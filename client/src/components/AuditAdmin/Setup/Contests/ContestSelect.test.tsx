@@ -272,7 +272,12 @@ describe('Audit Setup > Contests (Ballot Comparison)', () => {
       expect(within(rows[3]).getByRole('checkbox')).not.toBeChecked()
 
       // Filter by contest name
-      userEvent.type(screen.getByRole('textbox'), 'contest 2')
+      userEvent.type(
+        screen.getByRole('textbox', {
+          name: 'Filter by contest or jurisdiction name',
+        }),
+        'contest 2'
+      )
       rows = screen.getAllByRole('row')
       expect(rows).toHaveLength(1 + 1) // Includes headers
       within(rows[1]).getByText('Contest 2')
@@ -281,7 +286,11 @@ describe('Audit Setup > Contests (Ballot Comparison)', () => {
       userEvent.click(within(rows[1]).getByRole('checkbox'))
 
       // Now reset filter and confirmed it's still checked
-      userEvent.clear(screen.getByRole('textbox'))
+      userEvent.clear(
+        screen.getByRole('textbox', {
+          name: 'Filter by contest or jurisdiction name',
+        })
+      )
       rows = screen.getAllByRole('row')
       expect(rows).toHaveLength(3 + 1) // Includes headers
       expect(within(rows[1]).getByRole('checkbox')).toBeChecked()
@@ -289,7 +298,12 @@ describe('Audit Setup > Contests (Ballot Comparison)', () => {
       expect(within(rows[3]).getByRole('checkbox')).not.toBeChecked()
 
       // Filter by jurisdiction name
-      userEvent.type(screen.getByRole('textbox'), 'one')
+      userEvent.type(
+        screen.getByRole('textbox', {
+          name: 'Filter by contest or jurisdiction name',
+        }),
+        'one'
+      )
       rows = screen.getAllByRole('row')
       expect(rows).toHaveLength(2 + 1) // Includes headers
       within(rows[1]).getByText('Contest 1.\'"')
@@ -299,7 +313,11 @@ describe('Audit Setup > Contests (Ballot Comparison)', () => {
       userEvent.click(within(rows[1]).getByRole('checkbox'))
 
       // Now reset filter and confirmed it's still unchecked
-      userEvent.clear(screen.getByRole('textbox'))
+      userEvent.clear(
+        screen.getByRole('textbox', {
+          name: 'Filter by contest or jurisdiction name',
+        })
+      )
       rows = screen.getAllByRole('row')
       expect(rows).toHaveLength(3 + 1) // Includes headers
       expect(within(rows[1]).getByRole('checkbox')).not.toBeChecked()

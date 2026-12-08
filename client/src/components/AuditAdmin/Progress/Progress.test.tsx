@@ -1070,10 +1070,15 @@ describe('Progress screen', () => {
       within(dialog).getByText(new Date(note.createdAt).toLocaleString())
       const addNote = within(dialog).getByRole('button', { name: 'Add Note' })
       expect(addNote).toBeDisabled()
-      userEvent.type(within(dialog).getByRole('textbox'), newNote.text)
+      userEvent.type(
+        within(dialog).getByRole('textbox', { name: 'Note' }),
+        newNote.text
+      )
       userEvent.click(addNote)
       await within(dialog).findByText(newNote.text)
-      expect(within(dialog).getByRole('textbox')).toHaveValue('')
+      expect(within(dialog).getByRole('textbox', { name: 'Note' })).toHaveValue(
+        ''
+      )
     })
   })
 
@@ -2007,7 +2012,9 @@ describe('Progress screen', () => {
 
       expect(history.location.search).toEqual('')
 
-      const filter = screen.getByPlaceholderText('Filter by name...')
+      const filter = screen.getByRole('textbox', {
+        name: 'Filter jurisdictions by name',
+      })
       userEvent.type(filter, '1')
       expect(screen.getAllByRole('row')).toHaveLength(1 + 2) // includes headers and footers
       screen.getByRole('cell', { name: 'Jurisdiction 1' })
