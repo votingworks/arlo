@@ -83,6 +83,7 @@ describe('Batch comparison data entry', () => {
         userEvent.click(screen.getByRole('button', { name: batch }))
         // eslint-disable-next-line no-await-in-loop
         await screen.findByRole('heading', { name: batch })
+        screen.getByRole('tabpanel', { name: 'Vote Totals' })
         const batchTable = screen.getByRole('table')
 
         const headers = within(batchTable).getAllByRole('columnheader')
@@ -331,6 +332,7 @@ describe('Batch comparison data entry', () => {
       let sheet1Tab = screen.getByRole('tab', { name: 'Sheet 1' })
       let sheet2Tab = screen.getByRole('tab', { name: 'Sheet 2' })
       expect(sheet1Tab).toHaveAttribute('aria-selected', 'true')
+      screen.getByRole('tabpanel', { name: 'Sheet 1' })
 
       // Edit the sheet
       userEvent.click(screen.getByRole('button', { name: /Edit Sheet/ }))

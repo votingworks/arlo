@@ -353,7 +353,7 @@ const BatchDetail: React.FC<IBatchDetailProps> = ({
         // wrapper
         <TabsWrapper isAnimationEnabled={isTabsAnimationEnabled}>
           <Tabs
-            id={batch.name}
+            id={batch.id}
             onChange={(newTabId: string) => {
               setSelectedTabId(newTabId)
             }}
@@ -439,6 +439,7 @@ const BatchResultTallySheet: React.FC<IBatchResultTallySheetProps> = ({
   updateSheet,
 }) => {
   const tabs = tabsFromSheets(sheets)
+  const selectedTabTitleId = `${Classes.TAB}-title_${batch.id}_${selectedTabId}`
   const isTotalsSheet = selectedTabId === VOTE_TOTALS_TAB_ID
   const selectedSheet = isTotalsSheet
     ? null
@@ -488,7 +489,7 @@ const BatchResultTallySheet: React.FC<IBatchResultTallySheetProps> = ({
         // instead of in the parent component so that we can create a separate react-hook-form form
         // per sheet (sharing the form across sheets requires diligent resetting)
         <TabsWrapper>
-          <Tabs id={batch.name} selectedTabId={selectedTabId}>
+          <Tabs id={batch.id} selectedTabId={selectedTabId}>
             {tabs.map(tab =>
               selectedTabId === tab.id ? (
                 <input
@@ -504,6 +505,7 @@ const BatchResultTallySheet: React.FC<IBatchResultTallySheetProps> = ({
                     Classes.INPUT,
                     errors.name && Classes.INTENT_DANGER
                   )}
+                  id={selectedTabTitleId}
                   key={tab.id}
                   name="name"
                   readOnly={isSubmitting}
@@ -524,7 +526,8 @@ const BatchResultTallySheet: React.FC<IBatchResultTallySheetProps> = ({
       <div
         // Since we have to render two tab bars, we aren't able to use the tab bar's built-in
         // `panel` prop and have to manually apply attributes for tab panel accessibility
-        aria-labelledby={`${Classes.TAB_PANEL}_${batch.name}_${selectedTabId}`}
+        aria-labelledby={selectedTabTitleId}
+        id={`${Classes.TAB_PANEL}_${batch.id}_${selectedTabId}`}
         role="tabpanel"
       >
         {contests.map((contest, contestIndex) => (
