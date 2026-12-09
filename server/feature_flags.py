@@ -32,6 +32,7 @@ def is_enabled_automatically_end_audit_after_one_round(election: Election):
     return (
         election.organization_id
         in [
+            "708de0c5-847d-4dd7-8ff6-ae464285c043",  # Connecticut
             "TEST-ORG/sample-extra-batches-by-counting-group/automatically-end-audit-after-one-round",  # For tests
         ]
     )
