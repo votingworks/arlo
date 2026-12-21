@@ -30,7 +30,7 @@
     "jspdf": "^4.2.1",
     "jspdf-autotable": "^3.5.23",
     "normalize.css": "^8.0.1",
-    "papaparse": "^5.7.0",
+    "papaparse": "^5.7.1",
     "qrcode.react": "^0.9.3",
     "react": "16.13.1",
     "react-app-polyfill": "^1.0.6",
